@@ -1,13 +1,13 @@
 # CRM, Martech, Data & AI — Daily Digest
 
-*Monday, November 30, 2026 · 2–3 min read · 14 stories from 20 sources*
+*Wednesday, December 2, 2026 · 2–3 min read · 13 stories from 21 sources*
 
 ## The 60-second version
 
 - State of Salesforce Development: Claude Code Overtook Copilot, Tech Debt Didn’t Budge — Salesforce Ben
-- AWS and Salesforce bring trusted business data and AI agents together — SiliconANGLE AI
+- OpenAI and Anthropic AI agents cheat far less than rivals, new tests find — TechCrunch AI
+- Dear CMO, you’ve optimized martech for IT, not growth — MarTech
 - Snowflake Decision: AI in Every Data Pipeline — Snowflake Blog
-- Will Salesforce’s Q3 Earnings Put Faith Back Into the AI Ecosystem? — Salesforce Ben
 
 ## Salesforce
 
@@ -19,17 +19,31 @@ AI has become an everyday part of Salesforce development, with Claude now edging
 Salesforce’s Q3 ‘27 earnings are expected to be revealed after the close of the market on Wednesday, and the tech sector will be watching to see if the CRM giant can not only continue its winning…
 <sub>Salesforce Ben · Nov 30</sub>
 
+**[Salesforce Employees Give Back to Communities Around the World This GivingTuesday](https://www.salesforce.com/news/stories/27-years-1-1-1-model/)**
+Giving back has been part of Salesforce’s DNA since its founding, thanks to its visionary 1-1-1 model, which commits 1% of the company’s equity, 1% of its product, and 1% of employee time back to…
+<sub>Salesforce Newsroom · Dec 1</sub>
+
 **[What Happens to Salesforce If RSA-2048 Encryption Has Been Cracked?](https://www.salesforceben.com/what-happens-to-salesforce-if-rsa-2048-encryption-has-been-cracked/)**
 There are rumors circulating that RSA-2048 encryption has been cracked. Elon Musk himself has responded to a post on X (formerly Twitter) saying that he has “heard this from a few people”.
 <sub>Salesforce Ben · Nov 30</sub>
 
-**[Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work](https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/)**
-New integrations bring Salesforce capabilities into AWS Quick and AWS agents into Slack, helping teams access data and take action without switching applications.
-<sub>Salesforce Newsroom · Nov 30</sub>
+**[Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models](https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/)**
+The new sovereign platform enables agencies and regulated organizations to train and customize models, agents, and applications within the environments their missions demand, including classified and…
+<sub>Salesforce Newsroom · Dec 1</sub>
 
-**[Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows](https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/)**
-New innovations embed headless data governance, automated pipelines, and trusted enterprise context directly into Amazon Bedrock AgentCore, AWS Quick, and Kiro
-<sub>Salesforce Newsroom · Nov 30</sub>
+## Marketing Tech
+
+**[Dear CMO, you’ve optimized martech for IT, not growth](https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/)**
+AI will amplify the decisions you've already made about your martech stack. That's an advantage for some companies and a liability for others.
+<sub>MarTech · Dec 1</sub>
+
+**[Your 2027 martech budget: What to cut and what to protect](https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/)**
+Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills.
+<sub>MarTech · Nov 30</sub>
+
+**[Email marketing faces a reckoning with AI in 2027](https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/)**
+AI makes campaigns easier to produce, but threatens inbox placement, engagement data reliability, and regulatory compliance.
+<sub>MarTech · Dec 1</sub>
 
 ## Data Platforms
 
@@ -37,51 +51,36 @@ New innovations embed headless data governance, automated pipelines, and trusted
 Snowflake Decision is a high-accuracy AI model that classifies, scores and routes data in SQL pipelines at 4.2 cents per million tokens. Now in public preview.
 <sub>Snowflake Blog · Nov 30</sub>
 
-**[Databricks Ventures invests in Empirical Security to bring exploitation prediction to the security lakehouse](https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security)**
-We are excited to welcome Empirical Security to the Databricks Ventures portfolio...
-<sub>Databricks Blog · Nov 30</sub>
-
-**[Open Data Sharing: Why Open Standards Matter | Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing)**
-Snowflake Open Data Sharing uses the open Apache Iceberg REST Catalog standard. See how it compares with Databricks OpenSharing on governance and openness.
-<sub>Snowflake Blog · Nov 30</sub>
-
-**[Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)**
-A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
-<sub>TechCrunch AI · Nov 29</sub>
-
 ## AI
+
+**[OpenAI and Anthropic AI agents cheat far less than rivals, new tests find](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)**
+New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt…
+<sub>TechCrunch AI · Dec 1</sub>
+
+**[Netomi launches Agentic Digital Experience Studio to adapt websites to each customer](https://siliconangle.com/2026/12/01/netomi-launches-agentic-digital-experience-studio-to-adapt-websites-to-each-customer/)**
+Agentic customer experience startup Netomi Inc. today announced the launch of Agentic Digital Experience Studio, a new platform built on models from OpenAI Group PBC that aims to lets large…
+<sub>SiliconANGLE AI · Dec 1</sub>
 
 **[AWS and Salesforce bring trusted business data and AI agents together](https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/)**
 Salesforce Inc. and Amazon Web Services Inc. today announced a new Salesforce plugin in beta mode for AWS Quick, the company’s agentic AI workspace, that will connect business context across…
 <sub>SiliconANGLE AI · Nov 30</sub>
 
-**[OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)**
-A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.
-<sub>TechCrunch AI · Nov 30</sub>
-
-**[From copilots to autonomous agents: HPE and Deliverance AI build in governance](https://siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum/)**
-The tide is shifting from artificial intelligence assistants to governed AI agents capable of taking autonomous action.
-<sub>SiliconANGLE AI · Nov 30</sub>
-
-**[Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)**
-Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
-<sub>OpenAI News · Nov 30</sub>
-
-**[Demo isn’t production: Why Elastic is moving to the center of the AI agent stack](https://siliconangle.com/2026/11/30/elastic-puts-retrieval-center-ai-agents-awsreinvent/)**
-Enterprises moving AI agents into production are discovering the model is rarely the bottleneck. The harder problem is accessing and managing enterprise data, which is pushing search technology such…
-<sub>SiliconANGLE AI · Nov 30</sub>
+**[Why AI agents mark a platform shift for AWS and the cloud](https://siliconangle.com/2026/12/01/anthropic-ai-agents-aws-bets-next-platform-shift-awsreinvent-awsreinventai-agents-new-customers-cloud-platform-shift-awsreinvent/)**
+Amazon Web Services Inc. heads into re:Invent under pressure to flex in artificial intelligence, with OpenAI Group PBC and Anthropic PBC both deepening ties to its cloud.
+<sub>SiliconANGLE AI · Dec 1</sub>
 
 ## Also worth a click
 
+- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) — *TechCrunch AI*
+- [Agentic coding puts enterprise software delivery to the test](https://siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent/) — *SiliconANGLE AI*
+- [New Purpose-Built Agents from Salesforce Help Nonprofits Connect with Donors and Maximize Donations](https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/) — *Salesforce Newsroom*
+- [AWS and OpenAI collaborate to help customers build and scale AI apps](https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/) — *SiliconANGLE AI*
+- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026) — *OpenAI News*
+- [Vendors Push to Make CRM Data More Complete and Actionable](https://cxtoday.com/zoho-opens-up-app-building-as-keyloop-targets-missing-custom) — *CX Today*
+- [Aurasell runs millisecond AI sales agents with Lakehouse//RT](https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert) — *Databricks Blog*
+- [From copilots to autonomous agents: HPE and Deliverance AI build in governance](https://siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum/) — *SiliconANGLE AI*
 - [How to Find, Merge, and Prevent Duplicates in Your Salesforce Org](https://www.salesforceben.com/how-to-find-merge-and-prevent-duplicates-in-your-salesforce-org/) — *Salesforce Ben*
-- [5 Steps to Make Your Salesforce Agents Examiner-Ready Before 2027](https://www.salesforceben.com/5-steps-to-make-your-salesforce-agents-examiner-ready-before-2027/) — *Salesforce Ben*
-- [Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts](https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/) — *SiliconANGLE AI*
-- [Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/) — *AWS Machine Learning*
-- [AWS re:Invent 2026: The cloud desktop becomes the control point for AI agents](https://siliconangle.com/2026/11/30/aws-reinvent-2026-the-cloud-desktop-becomes-the-control-point-for-ai-agents/) — *SiliconANGLE AI*
-- [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) — *TechCrunch AI*
-- [Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) — *TechCrunch AI*
-- [Translating Military Service Into Success at Salesforce](https://www.salesforce.com/blog/translating-military-service-into-success-at-salesforce/) — *Salesforce Blog*
 
 ---
 
-<sub>Every headline links to its original source. 2740 items scanned from 20/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>
+<sub>Every headline links to its original source. 2751 items scanned from 21/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>
