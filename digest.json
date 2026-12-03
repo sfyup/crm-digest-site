@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-02T08:21:09.215Z",
+  "generatedAt": "2026-12-03T12:59:32.190Z",
   "stats": {
-    "considered": 2751,
-    "relevant": 65,
-    "featured": 13,
-    "quickLinks": 9,
+    "considered": 2761,
+    "relevant": 89,
+    "featured": 14,
+    "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 715,
-    "minutes": 2.9791666666666665,
+    "words": 675,
+    "minutes": 2.8125,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "State of Salesforce Development: Claude Code Overtook Copilot, Tech Debt Didn’t Budge — Salesforce Ben",
-    "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find — TechCrunch AI",
-    "Dear CMO, you’ve optimized martech for IT, not growth — MarTech",
-    "Snowflake Decision: AI in Every Data Pipeline — Snowflake Blog"
+    "Salesforce and OpenAI Announce ‘ChatGPTforce’ in Q3 ’27 Earnings — Salesforce Ben",
+    "The CDP space shifts again, as Zeta Global acquires Tealium — MarTech",
+    "Snowflake and AWS: A Connected Foundation for the Agentic Enterprise — Snowflake Blog",
+    "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find — TechCrunch AI"
   ],
   "sections": [
     {
@@ -25,49 +25,54 @@
       "label": "Salesforce",
       "items": [
         {
-          "title": "State of Salesforce Development: Claude Code Overtook Copilot, Tech Debt Didn’t Budge",
-          "url": "https://www.salesforceben.com/state-of-salesforce-development-claude-code-overtook-copilot-tech-debt-didnt-budge/",
+          "title": "Salesforce and OpenAI Announce ‘ChatGPTforce’ in Q3 ’27 Earnings",
+          "url": "https://www.salesforceben.com/salesforce-and-openai-announce-chatgptforce-in-q3-27-earnings/",
           "source": "Salesforce Ben",
-          "date": "2026-11-30T14:10:21.000Z",
-          "summary": "AI has become an everyday part of Salesforce development, with Claude now edging ahead of ChatGPT and developers increasingly considering what AI means for their careers.",
-          "score": 71.5,
+          "date": "2026-12-03T11:25:33.000Z",
+          "summary": "Salesforce and OpenAI have announced ‘ChatGPTforce’ – a new partnership tool bringing ChatGPT and Salesforce closer together.",
+          "score": 137.2,
           "alsoCoveredBy": []
         },
         {
-          "title": "Will Salesforce’s Q3 Earnings Put Faith Back Into the AI Ecosystem?",
-          "url": "https://www.salesforceben.com/will-salesforces-q3-earnings-put-faith-back-into-the-ai-ecosystem/",
-          "source": "Salesforce Ben",
-          "date": "2026-11-30T12:45:40.000Z",
-          "summary": "Salesforce’s Q3 ‘27 earnings are expected to be revealed after the close of the market on Wednesday, and the tech sector will be watching to see if the CRM giant can not only continue its winning…",
-          "score": 53.2,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Employees Give Back to Communities Around the World This GivingTuesday",
-          "url": "https://www.salesforce.com/news/stories/27-years-1-1-1-model/",
+          "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
           "source": "Salesforce Newsroom",
-          "date": "2026-12-01T15:23:33.000Z",
-          "summary": "Giving back has been part of Salesforce’s DNA since its founding, thanks to its visionary 1-1-1 model, which commits 1% of the company’s equity, 1% of its product, and 1% of employee time back to…",
-          "score": 41.5,
+          "date": "2026-12-02T21:05:00.000Z",
+          "summary": "The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows.",
+          "score": 108.6,
           "alsoCoveredBy": []
         },
         {
-          "title": "What Happens to Salesforce If RSA-2048 Encryption Has Been Cracked?",
-          "url": "https://www.salesforceben.com/what-happens-to-salesforce-if-rsa-2048-encryption-has-been-cracked/",
+          "title": "Salesforce Finally Confirms New Agent and MCP Pricing",
+          "url": "https://www.salesforceben.com/salesforce-finally-confirms-new-agent-and-mcp-pricing/",
           "source": "Salesforce Ben",
-          "date": "2026-11-30T16:00:32.000Z",
-          "summary": "There are rumors circulating that RSA-2048 encryption has been cracked. Elon Musk himself has responded to a post on X (formerly Twitter) saying that he has “heard this from a few people”.",
-          "score": 39.1,
+          "date": "2026-12-03T10:26:38.000Z",
+          "summary": "Salesforce has now confirmed how AI agents will work with Salesforce and what it will cost after announcing in September that it would be charging Flex Credits for agentic MCP and API calls.",
+          "score": 94.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
-          "source": "Salesforce Newsroom",
-          "date": "2026-12-01T13:00:00.000Z",
-          "summary": "The new sovereign platform enables agencies and regulated organizations to train and customize models, agents, and applications within the environments their missions demand, including classified and…",
-          "score": 35.8,
+          "title": "Salesforce Stock Drops 10% With Weak Forecasts Despite Strong Revenue",
+          "url": "https://www.salesforceben.com/salesforce-stock-drops-10-with-weak-forecasts-despite-strong-revenue/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-03T09:51:08.000Z",
+          "summary": "Salesforce shares have sunk 10% in extended trading after the company announced its Q3 2027 financial results on Wednesday.",
+          "score": 90,
           "alsoCoveredBy": []
+        },
+        {
+          "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+          "source": "Salesforce Newsroom",
+          "date": "2026-12-02T21:05:00.000Z",
+          "summary": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone.",
+          "score": 65.7,
+          "alsoCoveredBy": [
+            {
+              "source": "Salesforce Blog",
+              "url": "https://www.salesforce.com/blog/agents-work-with-sf-cost/"
+            }
+          ]
         }
       ]
     },
@@ -76,30 +81,30 @@
       "label": "Marketing Tech",
       "items": [
         {
+          "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
+          "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
+          "source": "MarTech",
+          "date": "2026-12-02T22:38:54.000Z",
+          "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better.",
+          "score": 66.7,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Your customer journey wasn’t built for AI assistants",
+          "url": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/",
+          "source": "MarTech",
+          "date": "2026-12-02T13:45:00.000Z",
+          "summary": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales.",
+          "score": 47.7,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Dear CMO, you’ve optimized martech for IT, not growth",
           "url": "https://martech.org/dear-cmo-youve-optimized-martech-for-it-not-growth/",
           "source": "MarTech",
           "date": "2026-12-01T13:22:00.000Z",
           "summary": "AI will amplify the decisions you've already made about your martech stack. That's an advantage for some companies and a liability for others.",
-          "score": 53.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Your 2027 martech budget: What to cut and what to protect",
-          "url": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
-          "source": "MarTech",
-          "date": "2026-11-30T13:03:00.000Z",
-          "summary": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills.",
-          "score": 36.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Email marketing faces a reckoning with AI in 2027",
-          "url": "https://martech.org/email-marketing-faces-a-reckoning-with-ai-in-2027/",
-          "source": "MarTech",
-          "date": "2026-12-01T13:56:00.000Z",
-          "summary": "AI makes campaigns easier to produce, but threatens inbox placement, engagement data reliability, and regulatory compliance.",
-          "score": 32.8,
+          "score": 33.9,
           "alsoCoveredBy": []
         }
       ]
@@ -109,12 +114,12 @@
       "label": "Data Platforms",
       "items": [
         {
-          "title": "Snowflake Decision: AI in Every Data Pipeline | Snowflake",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/integrate-ai-every-pipeline-snowflake-decision",
+          "title": "Snowflake and AWS: A Connected Foundation for the Agentic Enterprise",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-aws-reinvent-2026-agentic-enterprise",
           "source": "Snowflake Blog",
-          "date": "2026-11-30T18:12:26.000Z",
-          "summary": "Snowflake Decision is a high-accuracy AI model that classifies, scores and routes data in SQL pipelines at 4.2 cents per million tokens. Now in public preview.",
-          "score": 36.2,
+          "date": "2026-12-02T18:50:34.000Z",
+          "summary": "At AWS re:Invent 2026, Snowflake and AWS share new partner milestones, open data interoperability and Cortex AI integrations for the agentic enterprise.",
+          "score": 47,
           "alsoCoveredBy": []
         }
       ]
@@ -129,34 +134,43 @@
           "source": "TechCrunch AI",
           "date": "2026-12-01T18:59:25.000Z",
           "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt…",
-          "score": 70.1,
+          "score": 45.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "Netomi launches Agentic Digital Experience Studio to adapt websites to each customer",
-          "url": "https://siliconangle.com/2026/12/01/netomi-launches-agentic-digital-experience-studio-to-adapt-websites-to-each-customer/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-01T14:00:26.000Z",
-          "summary": "Agentic customer experience startup Netomi Inc. today announced the launch of Agentic Digital Experience Studio, a new platform built on models from OpenAI Group PBC that aims to lets large…",
-          "score": 44.4,
+          "title": "Mixpanel CPO Says AI Agents Demand New CX Signals Now",
+          "url": "https://cxtoday.com/mixpanel-cpo-says-ai-agents-demand-new-cx-signals-now",
+          "source": "CX Today",
+          "date": "2026-12-03T12:01:00.000Z",
+          "summary": "Mixpanel’s Annika Garbers explains why AI agents change UX, support accountability, product analytics, and CX measurement.",
+          "score": 43.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "AWS and Salesforce bring trusted business data and AI agents together",
-          "url": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
+          "title": "Ora launches with $75M to build the internet for AI agents",
+          "url": "https://siliconangle.com/2026/12/02/ora-launches-with-75m-to-build-the-internet-for-ai-agents/",
           "source": "SiliconANGLE AI",
-          "date": "2026-11-30T17:00:03.000Z",
-          "summary": "Salesforce Inc. and Amazon Web Services Inc. today announced a new Salesforce plugin in beta mode for AWS Quick, the company’s agentic AI workspace, that will connect business context across…",
-          "score": 42,
+          "date": "2026-12-02T16:50:38.000Z",
+          "summary": "Ora, a company working to make the existing web work for artificial intelligence agents, launched today with $75 million in funding across a seed round led by Sequoia and Index Ventures and a Series…",
+          "score": 37.7,
           "alsoCoveredBy": []
         },
         {
-          "title": "Why AI agents mark a platform shift for AWS and the cloud",
-          "url": "https://siliconangle.com/2026/12/01/anthropic-ai-agents-aws-bets-next-platform-shift-awsreinvent-awsreinventai-agents-new-customers-cloud-platform-shift-awsreinvent/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-01T19:44:51.000Z",
-          "summary": "Amazon Web Services Inc. heads into re:Invent under pressure to flex in artificial intelligence, with OpenAI Group PBC and Anthropic PBC both deepening ties to its cloud.",
-          "score": 41.4,
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-02T13:00:00.000Z",
+          "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+          "score": 36.3,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "AWS re:Invent 2026 – how Delta built its pre-flight checklist for AI agents",
+          "url": "https://diginomica.com/aws-reinvent-2026-how-delta-built-its-pre-flight-checklist-ai-agents",
+          "source": "Diginomica",
+          "date": "2026-12-03T11:43:01.000Z",
+          "summary": "Delta Air Lines’ Chief Architect drew some surprising – but illuminating – parallels between aircraft safety practices and the safe deployment and operation of AI agents",
+          "score": 35.9,
           "alsoCoveredBy": []
         }
       ]
@@ -164,48 +178,43 @@
   ],
   "quickLinks": [
     {
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch AI"
+      "title": "Why AI Agent Bans Should Worry Salesforce",
+      "url": "https://www.salesforceben.com/why-ai-agent-bans-should-worry-salesforce/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Agentic coding puts enterprise software delivery to the test",
-      "url": "https://siliconangle.com/2026/12/01/agentic-coding-puts-enterprise-software-delivery-to-the-test-awsreinvent/",
-      "source": "SiliconANGLE AI"
+      "title": "Acquired tastes - CEO Marc Benioff on how Salesforce has flavored its tech menu through buying in strategic ingredients",
+      "url": "https://diginomica.com/acquired-tastes-ceo-marc-benioff-how-salesforce-has-flavored-its-tech-menu-through-buying-strategic",
+      "source": "Diginomica"
     },
     {
-      "title": "New Purpose-Built Agents from Salesforce Help Nonprofits Connect with Donors and Maximize Donations",
-      "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
-      "source": "Salesforce Newsroom"
+      "title": "How to Connect Claude or ChatGPT to Salesforce Without Losing Control of Your Data",
+      "url": "https://www.salesforceben.com/how-to-connect-claude-or-chatgpt-to-salesforce-without-losing-control-of-your-data/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
-      "url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
-      "source": "SiliconANGLE AI"
+      "title": "Salesforce Launches AIforce Cert Two Months After SIforce Rename",
+      "url": "https://www.salesforceben.com/salesforce-launches-aiforce-cert-two-months-after-siforce-rename/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "OpenAI News"
     },
     {
-      "title": "Vendors Push to Make CRM Data More Complete and Actionable",
-      "url": "https://cxtoday.com/zoho-opens-up-app-building-as-keyloop-targets-missing-custom",
-      "source": "CX Today"
+      "title": "Salesforce’s 30-Day Token Limit: Are Your Integrations at Risk?",
+      "url": "https://www.salesforceben.com/salesforces-30-day-token-limit-are-your-integrations-at-risk/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
-      "source": "Databricks Blog"
+      "title": "Salesforce Quarterly Highlights: FY27 Q3 Product Releases and Corporate Announcements",
+      "url": "https://www.salesforce.com/news/stories/fy27-q3-highlights/",
+      "source": "Salesforce Newsroom"
     },
     {
-      "title": "From copilots to autonomous agents: HPE and Deliverance AI build in governance",
-      "url": "https://siliconangle.com/2026/11/30/hpe-deliveranceai-autonomous-agents-hpeaimomentum/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "How to Find, Merge, and Prevent Duplicates in Your Salesforce Org",
-      "url": "https://www.salesforceben.com/how-to-find-merge-and-prevent-duplicates-in-your-salesforce-org/",
+      "title": "18 Salesforce Admin Best Practices That Never Go Out of Style",
+      "url": "https://www.salesforceben.com/18-salesforce-admin-best-practices-that-never-go-out-of-style/",
       "source": "Salesforce Ben"
     }
   ]
