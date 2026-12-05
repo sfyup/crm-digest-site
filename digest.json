@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-04T19:30:15.399Z",
+  "generatedAt": "2026-12-05T18:59:46.785Z",
   "stats": {
-    "considered": 2768,
-    "relevant": 91,
+    "considered": 2770,
+    "relevant": 79,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 708,
-    "minutes": 2.95,
+    "words": 685,
+    "minutes": 2.8541666666666665,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
     "Claude Code Used by Majority of Salesforce Developers in 2026 — Salesforce Ben",
-    "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week — Salesforce Newsroom",
+    "Joint statement from OpenAI and Anthropic on recent advances in cryptography — OpenAI News",
     "The latest AI-powered martech news and releases — MarTech",
     "How Carvana Built Its Own CRM to Fit the Customer Journey — CX Today"
   ],
@@ -30,7 +30,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-04T09:00:00.000Z",
           "summary": "If you’ve been paying attention to the Salesforce ecosystem in 2026, then it’ll come as no surprise to you that Claude is an extremely popular tool for Salesforce builders.",
-          "score": 101.5,
+          "score": 73.6,
           "alsoCoveredBy": []
         },
         {
@@ -39,7 +39,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-03T16:21:41.000Z",
           "summary": "Salesforce and OpenAI have announced ‘ChatGPTforce’ – a new partnership tool bringing ChatGPT and Salesforce closer together.",
-          "score": 100.1,
+          "score": 65.9,
           "alsoCoveredBy": []
         },
         {
@@ -48,7 +48,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-03T16:19:51.000Z",
           "summary": "The last week has been big for anyone involved in cybersecurity (note: if you’re working in the Salesforce space, that includes you). Firstly, we saw rumors that RSA-2048 had been cracked.",
-          "score": 75.3,
+          "score": 49.6,
           "alsoCoveredBy": []
         },
         {
@@ -57,7 +57,7 @@
           "source": "Salesforce Newsroom",
           "date": "2026-12-02T21:05:00.000Z",
           "summary": "The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows.",
-          "score": 67.2,
+          "score": 35.4,
           "alsoCoveredBy": []
         },
         {
@@ -66,7 +66,7 @@
           "source": "Diginomica",
           "date": "2026-12-03T13:33:29.000Z",
           "summary": "OpenAI CEO Sam Altman is a big fan of Slack, Salesforce CEO Marc Benioff is a big fan of Dots - ideal for a new layer of the two firms relationship to open up.",
-          "score": 45.6,
+          "score": 29.4,
           "alsoCoveredBy": []
         }
       ]
@@ -81,7 +81,7 @@
           "source": "CX Today",
           "date": "2026-12-04T09:01:00.000Z",
           "summary": "Carvana built Carma instead of buying CRM, showing CX leaders why in-house customer service tech can fit complex journeys, AI and one-call resolution.",
-          "score": 40.5,
+          "score": 29.4,
           "alsoCoveredBy": []
         }
       ]
@@ -96,16 +96,7 @@
           "source": "MarTech",
           "date": "2026-12-03T15:20:13.000Z",
           "summary": "OpenAI says ChatGPT is 20% the size of Google. Rand Fishkin takes a closer look at the math and finds some rather generous accounting.",
-          "score": 45.5,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
-          "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
-          "source": "MarTech",
-          "date": "2026-12-02T22:38:54.000Z",
-          "summary": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better.",
-          "score": 41.8,
+          "score": 29.7,
           "alsoCoveredBy": []
         }
       ]
@@ -120,7 +111,16 @@
           "source": "Databricks Blog",
           "date": "2026-12-04T18:00:00.000Z",
           "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
-          "score": 30.5,
+          "score": 22.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Snowflake Hydra: One Picture for Space Force Mission Data",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/space-force-hydra-common-tactical-picture",
+          "source": "Snowflake Blog",
+          "date": "2026-12-04T20:06:37.000Z",
+          "summary": "Snowflake is helping the U.S. Space Force connect mission data across systems with Project Hydra, giving operators one common tactical picture.",
+          "score": 22.8,
           "alsoCoveredBy": []
         }
       ]
@@ -130,21 +130,21 @@
       "label": "AI",
       "items": [
         {
-          "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
-          "source": "Salesforce Newsroom",
-          "date": "2026-12-03T13:00:00.000Z",
-          "summary": "This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this…",
-          "score": 59.2,
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "date": "2026-12-05T09:00:00.000Z",
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+          "score": 49.5,
           "alsoCoveredBy": []
         },
         {
-          "title": "Salesforce gives AI agents identities of their own and a collective memory",
-          "url": "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-03T17:15:18.000Z",
-          "summary": "Salesforce Inc. today announced two new core updates to its agentic artificial intelligence infrastructure: Agent Identity and Agent Memory, which add AI agent identity and memory capabilities to…",
-          "score": 54.9,
+          "title": "AI Agents, Encryption and the Next CX Security Challenges",
+          "url": "https://cxtoday.com/ai-agents-encryption-and-the-next-cx-security-challenges",
+          "source": "CX Today",
+          "date": "2026-12-05T12:01:00.000Z",
+          "summary": "CX Today explains why Cloudflare, Anthropic and the NSA’s PQC warnings matter: RSA, NIST and AI agent security now need board-level planning.",
+          "score": 47,
           "alsoCoveredBy": []
         },
         {
@@ -153,25 +153,25 @@
           "source": "MarTech",
           "date": "2026-12-04T13:41:00.000Z",
           "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers.",
-          "score": 53.9,
+          "score": 39.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
-          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
           "source": "Salesforce Newsroom",
           "date": "2026-12-03T13:00:00.000Z",
-          "summary": "As companies deploy hundreds and eventually thousands of AI agents across different models and platforms, technology leaders need shared infrastructure that enables agents to understand their…",
-          "score": 49.7,
+          "summary": "This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this…",
+          "score": 38,
           "alsoCoveredBy": []
         },
         {
-          "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
-          "url": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
+          "title": "Salesforce gives AI agents identities of their own and a collective memory",
+          "url": "https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/",
           "source": "SiliconANGLE AI",
-          "date": "2026-12-04T13:59:30.000Z",
-          "summary": "As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it…",
-          "score": 41.6,
+          "date": "2026-12-03T17:15:18.000Z",
+          "summary": "Salesforce Inc. today announced two new core updates to its agentic artificial intelligence infrastructure: Agent Identity and Agent Memory, which add AI agent identity and memory capabilities to…",
+          "score": 36.4,
           "alsoCoveredBy": []
         }
       ]
@@ -189,34 +189,34 @@
       "source": "Salesforce Ben"
     },
     {
-      "title": "Why AI Agent Bans Should Worry Salesforce",
-      "url": "https://www.salesforceben.com/why-ai-agent-bans-should-worry-salesforce/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "How to Connect Claude or ChatGPT to Salesforce Without Losing Control of Your Data",
-      "url": "https://www.salesforceben.com/how-to-connect-claude-or-chatgpt-to-salesforce-without-losing-control-of-your-data/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "Salesforce Launches AIforce Cert Two Months After SIforce Rename",
-      "url": "https://www.salesforceben.com/salesforce-launches-aiforce-cert-two-months-after-siforce-rename/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "Salesforce Expands AIforce to Power a New Generation of AI Applications",
-      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
       "source": "Salesforce Newsroom"
     },
     {
-      "title": "Voice brings AI agent orchestration closer to customers",
-      "url": "https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/",
+      "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
+      "url": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
       "source": "SiliconANGLE AI"
     },
     {
-      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
-      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
-      "source": "Salesforce Newsroom"
+      "title": "Agentic coding outruns the processes meant to govern it",
+      "url": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/",
+      "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+      "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+      "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
+      "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
+      "url": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
+      "source": "MarTech"
     }
   ]
 }
