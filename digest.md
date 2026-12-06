@@ -1,13 +1,13 @@
 # CRM, Martech, Data & AI — Daily Digest
 
-*Saturday, December 5, 2026 · 2–3 min read · 14 stories from 21 sources*
+*Sunday, December 6, 2026 · 2–3 min read · 14 stories from 21 sources*
 
 ## The 60-second version
 
 - Claude Code Used by Majority of Salesforce Developers in 2026 — Salesforce Ben
-- Joint statement from OpenAI and Anthropic on recent advances in cryptography — OpenAI News
-- The latest AI-powered martech news and releases — MarTech
-- How Carvana Built Its Own CRM to Fit the Customer Journey — CX Today
+- OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ — TechCrunch AI
+- What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth — MS Dynamics 365 Blog
+- Snowflake Hydra: One Picture for Space Force Mission Data — Snowflake Blog
 
 ## Salesforce
 
@@ -15,45 +15,49 @@
 If you’ve been paying attention to the Salesforce ecosystem in 2026, then it’ll come as no surprise to you that Claude is an extremely popular tool for Salesforce builders.
 <sub>Salesforce Ben · Dec 4</sub>
 
-**[Salesforce and OpenAI Announce ‘ChatGPTforce’ in Q3 ’27 Earnings](https://www.salesforceben.com/salesforce-and-openai-announce-chatgptforce-in-q3-27-earnings/)**
-Salesforce and OpenAI have announced ‘ChatGPTforce’ – a new partnership tool bringing ChatGPT and Salesforce closer together.
-<sub>Salesforce Ben · Dec 3</sub>
-
-**[Anthropic’s Post-Quantum Cryptography: Salesforce Must Prepare](https://www.salesforceben.com/anthropics-post-quantum-cryptography-salesforce-must-prepare/)**
-The last week has been big for anyone involved in cybersecurity (note: if you’re working in the Salesforce space, that includes you). Firstly, we saw rumors that RSA-2048 had been cracked.
-<sub>Salesforce Ben · Dec 3</sub>
-
-**[Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT](https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/)**
-The expanded partnership pairs ChatGPT’s hands-free voice and proactive AI agents with Salesforce’s trusted customer context and business workflows.
-<sub>Salesforce Newsroom · Dec 2</sub>
-
-**[May another ‘force’ be with you - why Salesforce and OpenAI are dotty about ChatGPTforce](https://diginomica.com/may-another-force-be-you-why-salesforce-and-openai-are-dotty-about-chatgptforce)**
-OpenAI CEO Sam Altman is a big fan of Slack, Salesforce CEO Marc Benioff is a big fan of Dots - ideal for a new layer of the two firms relationship to open up.
-<sub>Diginomica · Dec 3</sub>
-
 ## CRM Platforms
+
+**[What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth](https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth/)**
+Discover what’s new in Dynamics 365 Project Operations, including Copilot and agents, flexible resource planning, connected service delivery, enhanced financial management, and new billing models.
+<sub>MS Dynamics 365 Blog · Dec 4</sub>
+
+**[What’s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your markets shift](https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new/)**
+Discover what’s new in Dynamics 365 Supply Chain Management and how the latest capabilities help organizations build more agile, resilient operations that can adapt faster as markets shift.
+<sub>MS Dynamics 365 Blog · Dec 4</sub>
 
 **[How Carvana Built Its Own CRM to Fit the Customer Journey](https://cxtoday.com/how-carvana-built-its-own-crm-to-fit-the-customer-journey)**
 Carvana built Carma instead of buying CRM, showing CX leaders why in-house customer service tech can fit complex journeys, AI and one-call resolution.
 <sub>CX Today · Dec 4</sub>
 
+**[Don’t vibe code your CRM — vibe code with it](https://www.salesforce.com/news/stories/vibe-code-with-your-crm/)**
+As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.
+<sub>Salesforce Newsroom · Dec 4</sub>
+
 ## Marketing Tech
 
-**[The latest AI-powered martech news and releases](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)**
-OpenAI says ChatGPT is 20% the size of Google. Rand Fishkin takes a closer look at the math and finds some rather generous accounting.
-<sub>MarTech · Dec 3</sub>
+**[MOps must move from context to coherence in 2027](https://martech.org/mops-must-move-from-context-to-coherence-in-2027/)**
+AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close.
+<sub>MarTech · Dec 4</sub>
 
 ## Data Platforms
-
-**[How partners use Lakebase Postgres branching on Azure Databricks](https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks)**
-Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...
-<sub>Databricks Blog · Dec 4</sub>
 
 **[Snowflake Hydra: One Picture for Space Force Mission Data](https://www.snowflake.com/content/snowflake-site/global/en/blog/space-force-hydra-common-tactical-picture)**
 Snowflake is helping the U.S. Space Force connect mission data across systems with Project Hydra, giving operators one common tactical picture.
 <sub>Snowflake Blog · Dec 4</sub>
 
+**[How partners use Lakebase Postgres branching on Azure Databricks](https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks)**
+Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...
+<sub>Databricks Blog · Dec 4</sub>
+
+**[Warehouse and Product Analytics with SAP and Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/sap-warehouse-product-analytics)**
+See how SAP and Snowflake zero-copy integration delivers live warehouse and product data for predictive inventory, BOM and fulfillment analytics.
+<sub>Snowflake Blog · Dec 3</sub>
+
 ## AI
+
+**[OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
+OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
+<sub>TechCrunch AI · Dec 5</sub>
 
 **[Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)**
 OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
@@ -67,24 +71,20 @@ CX Today explains why Cloudflare, Anthropic and the NSA’s PQC warnings matter:
 Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers.
 <sub>MarTech · Dec 4</sub>
 
-**[The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)**
-This year’s Cyber Week kicked off the first-ever agentic holiday shopping season. Instead of browsing gift ideas, scrolling through site after site, and hunting around for promo codes, consumers this…
-<sub>Salesforce Newsroom · Dec 3</sub>
-
-**[Salesforce gives AI agents identities of their own and a collective memory](https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/)**
-Salesforce Inc. today announced two new core updates to its agentic artificial intelligence infrastructure: Agent Identity and Agent Memory, which add AI agent identity and memory capabilities to…
-<sub>SiliconANGLE AI · Dec 3</sub>
+**[From chatbots to AI agents: Banco Guayaquil’s next chapter in banking](https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/)**
+As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it…
+<sub>SiliconANGLE AI · Dec 4</sub>
 
 ## Also worth a click
 
-- [Salesforce Finally Confirms New Agent and MCP Pricing](https://www.salesforceben.com/salesforce-finally-confirms-new-agent-and-mcp-pricing/) — *Salesforce Ben*
-- [Salesforce Stock Drops 10% With Weak Forecasts Despite Strong Revenue](https://www.salesforceben.com/salesforce-stock-drops-10-with-weak-forecasts-despite-strong-revenue/) — *Salesforce Ben*
-- [Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business](https://www.salesforce.com/news/stories/agent-identity-business-context/) — *Salesforce Newsroom*
-- [From chatbots to AI agents: Banco Guayaquil’s next chapter in banking](https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/) — *SiliconANGLE AI*
 - [Agentic coding outruns the processes meant to govern it](https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/) — *SiliconANGLE AI*
 - [Nvidia, OpenAI earnings revelations send tech stocks lower](https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/) — *SiliconANGLE AI*
 - [Post-quantum encryption upgrades could fall to cloud AI agents](https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/) — *SiliconANGLE AI*
-- [The CDP space shifts again, as Zeta Global acquires Tealium](https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/) — *MarTech*
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) — *TechCrunch AI*
+- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — *TechCrunch AI*
+- [Google unveils MedGemma 2 to power AI agents in healthcare](https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/) — *SiliconANGLE AI*
+- [Voice brings AI agent orchestration closer to customers](https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/) — *SiliconANGLE AI*
+- [Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud](https://siliconangle.com/2026/12/03/ai-agent-surge-reshaping-aws-custom-silicon-awsreinvent/) — *SiliconANGLE AI*
 
 ---
 
