@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T18:57:21.346Z",
+  "generatedAt": "2026-12-08T00:09:54.940Z",
   "stats": {
-    "considered": 2770,
-    "relevant": 39,
+    "considered": 2771,
+    "relevant": 50,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 677,
-    "minutes": 2.8208333333333333,
+    "words": 660,
+    "minutes": 2.75,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "Claude Code Used by Majority of Salesforce Developers in 2026 — Salesforce Ben",
-    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ — TechCrunch AI",
-    "What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth — MS Dynamics 365 Blog",
-    "Snowflake Hydra: One Picture for Space Force Mission Data — Snowflake Blog"
+    "Anthropic and OpenAI Confirm AI Found Weaknesses in Modern Cryptography — Salesforce Ben",
+    "Salesforce Restores Conga Integrations a Week After ‘Suspicious Activity’ Shutdown — Salesforce Ben",
+    "HubSpot Flips 80% of Resources to Headless as Vendors Chase Real ROI — CX Today",
+    "How to audit your martech stack without breaking workflows — MarTech"
   ],
   "sections": [
     {
@@ -25,12 +25,48 @@
       "label": "Salesforce",
       "items": [
         {
-          "title": "Claude Code Used by Majority of Salesforce Developers in 2026",
-          "url": "https://www.salesforceben.com/claude-code-used-by-majority-of-salesforce-developers-in-2026/",
+          "title": "Salesforce Restores Conga Integrations a Week After ‘Suspicious Activity’ Shutdown",
+          "url": "https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/",
           "source": "Salesforce Ben",
-          "date": "2026-12-04T09:00:00.000Z",
-          "summary": "If you’ve been paying attention to the Salesforce ecosystem in 2026, then it’ll come as no surprise to you that Claude is an extremely popular tool for Salesforce builders.",
-          "score": 45.2,
+          "date": "2026-12-07T13:01:18.000Z",
+          "summary": "Salesforce has re-enabled connections to Conga apps a week after disabling them due to suspected “suspicious activity”.",
+          "score": 66.3,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Salesforce Technical Debt: Renovate, Rebuild, or Re-Platform? A Decision Guide",
+          "url": "https://www.salesforceben.com/salesforce-technical-debt-renovate-rebuild-or-re-platform-a-decision-guide/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-07T10:00:00.000Z",
+          "summary": "Imagine you’re back in 2010, and you’ve just bought Salesforce as your CRM system. You gather a dream team of architects and developers and set about building a state-of-the-art platform for your…",
+          "score": 63.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Email Deliverability Across Salesforce: Marketing Cloud, Account Engagement & Sales Cloud Compared",
+          "url": "https://www.salesforce.com/blog/email-deliverability-across-salesforce-marketing-cloud-account-engagement-sales-cloud-compared/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-07T10:41:42.000Z",
+          "summary": "Here is a situation I see repeatedly in support cases: a company has Marketing Cloud set up for campaigns, Account Engagement running nurture programs, and their sales reps sending emails directly…",
+          "score": 55.8,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Activate Microsoft Fabric OneLake Data in Salesforce Data 360 with Zero Copy File Federation",
+          "url": "https://www.salesforce.com/blog/activate-microsoft-fabric-onelake-data-salesforce-data-360-zero-copy/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-07T18:34:40.000Z",
+          "summary": "Enterprises run on data that lives in more than one place. Customer relationships sit in Salesforce, while analytics, telemetry, finance and supply chain data sit in Microsoft Fabric OneLake.",
+          "score": 43.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Ask (a Trailblazer’s) Slackbot",
+          "url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
+          "source": "Salesforce Newsroom",
+          "date": "2026-12-07T16:00:00.000Z",
+          "summary": "Advice for the agentic age from a columnist that always has the right context",
+          "score": 24.3,
           "alsoCoveredBy": []
         }
       ]
@@ -40,39 +76,12 @@
       "label": "CRM Platforms",
       "items": [
         {
-          "title": "What’s new in Dynamics 365 Project Operations: Turn project performance into more profitable growth",
-          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-project-operations-profitable-growth/",
-          "source": "MS Dynamics 365 Blog",
-          "date": "2026-12-04T19:52:03.000Z",
-          "summary": "Discover what’s new in Dynamics 365 Project Operations, including Copilot and agents, flexible resource planning, connected service delivery, enhanced financial management, and new billing models.",
-          "score": 29.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "What’s new in Dynamics 365 Supply Chain Management: Build operations that adapts faster than your markets shift",
-          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/04/dynamics-365-supply-chain-management-whats-new/",
-          "source": "MS Dynamics 365 Blog",
-          "date": "2026-12-04T23:00:00.000Z",
-          "summary": "Discover what’s new in Dynamics 365 Supply Chain Management and how the latest capabilities help organizations build more agile, resilient operations that can adapt faster as markets shift.",
-          "score": 28.6,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "How Carvana Built Its Own CRM to Fit the Customer Journey",
-          "url": "https://cxtoday.com/how-carvana-built-its-own-crm-to-fit-the-customer-journey",
+          "title": "HubSpot Flips 80% of Resources to Headless as Vendors Chase Real ROI",
+          "url": "https://cxtoday.com/hubspot-flips-80-of-resources-to-ai-as-vendors-chase-real-roi",
           "source": "CX Today",
-          "date": "2026-12-04T09:01:00.000Z",
-          "summary": "Carvana built Carma instead of buying CRM, showing CX leaders why in-house customer service tech can fit complex journeys, AI and one-call resolution.",
-          "score": 18,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Don’t vibe code your CRM — vibe code with it",
-          "url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
-          "source": "Salesforce Newsroom",
-          "date": "2026-12-04T16:00:00.000Z",
-          "summary": "As AI lowers the cost of writing code, enterprises are discovering where DIY pays off — and why security, compliance, and business logic still belong on an established platform.",
-          "score": 13.8,
+          "date": "2026-12-07T15:12:00.000Z",
+          "summary": "HubSpot is moving 80% of its resources to customers who use it through AI assistants, while Netcore and Koddi tie their pitch to measurable outcomes.",
+          "score": 40.1,
           "alsoCoveredBy": []
         }
       ]
@@ -82,12 +91,12 @@
       "label": "Marketing Tech",
       "items": [
         {
-          "title": "MOps must move from context to coherence in 2027",
-          "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/",
+          "title": "How to audit your martech stack without breaking workflows",
+          "url": "https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/",
           "source": "MarTech",
-          "date": "2026-12-04T14:57:13.000Z",
-          "summary": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close.",
-          "score": 12.8,
+          "date": "2026-12-07T13:38:00.000Z",
+          "summary": "Trimming redundant marketing tools requires mapping data flows and user adoption before canceling contracts to protect active campaigns.",
+          "score": 35.8,
           "alsoCoveredBy": []
         }
       ]
@@ -97,30 +106,21 @@
       "label": "Data Platforms",
       "items": [
         {
-          "title": "Snowflake Hydra: One Picture for Space Force Mission Data",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/space-force-hydra-common-tactical-picture",
-          "source": "Snowflake Blog",
-          "date": "2026-12-04T20:06:37.000Z",
-          "summary": "Snowflake is helping the U.S. Space Force connect mission data across systems with Project Hydra, giving operators one common tactical picture.",
-          "score": 15.4,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "How partners use Lakebase Postgres branching on Azure Databricks",
-          "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+          "title": "How Verana Health accelerated clinical research and patient treatments with Databricks Genie",
+          "url": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
           "source": "Databricks Blog",
-          "date": "2026-12-04T18:00:00.000Z",
-          "summary": "Lakebase branching gives partners a safe way to build and debug AI agents on real customer data...",
-          "score": 15.2,
+          "date": "2026-12-07T16:45:00.000Z",
+          "summary": "Verana Health converts raw, unstructured clinical data into high-fidelity, regulatory-grade...",
+          "score": 22.1,
           "alsoCoveredBy": []
         },
         {
-          "title": "Warehouse and Product Analytics with SAP and Snowflake",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/sap-warehouse-product-analytics",
-          "source": "Snowflake Blog",
-          "date": "2026-12-03T20:58:00.000Z",
-          "summary": "See how SAP and Snowflake zero-copy integration delivers live warehouse and product data for predictive inventory, BOM and fulfillment analytics.",
-          "score": 9.5,
+          "title": "Accelerating Vector Search in the Lakehouse with Vector Optimization",
+          "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+          "source": "Databricks Blog",
+          "date": "2026-12-07T19:00:00.000Z",
+          "summary": "We’re excited to announce the Beta of Vector Optimization, which uses a vector index...",
+          "score": 19.9,
           "alsoCoveredBy": []
         }
       ]
@@ -130,48 +130,48 @@
       "label": "AI",
       "items": [
         {
-          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-05T20:22:40.000Z",
-          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-          "score": 38.7,
+          "title": "Anthropic and OpenAI Confirm AI Found Weaknesses in Modern Cryptography",
+          "url": "https://www.salesforceben.com/anthropic-and-openai-confirm-ai-found-weaknesses-in-modern-cryptography/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-07T14:22:36.000Z",
+          "summary": "The last week has been chaotic in the world of AI and cryptography. From tech billionaires fuelling rumors to government agencies issuing warnings, the threats and concerns continue to mount.",
+          "score": 87.6,
           "alsoCoveredBy": []
         },
         {
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "source": "OpenAI News",
-          "date": "2026-12-05T09:00:00.000Z",
-          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-          "score": 35.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "AI Agents, Encryption and the Next CX Security Challenges",
-          "url": "https://cxtoday.com/ai-agents-encryption-and-the-next-cx-security-challenges",
+          "title": "How CX Buyers Should Judge Agentic AI Claims, According to UJET",
+          "url": "https://cxtoday.com/how-cx-buyers-should-judge-agentic-ai-claims-according-to-ujet-cs-0190",
           "source": "CX Today",
-          "date": "2026-12-05T12:01:00.000Z",
-          "summary": "CX Today explains why Cloudflare, Anthropic and the NSA’s PQC warnings matter: RSA, NIST and AI agent security now need board-level planning.",
-          "score": 34.4,
+          "date": "2026-12-07T13:31:00.000Z",
+          "summary": "CX Today on UJET: judge agentic AI by workflow execution, human control and AXO orchestration across CX systems, not chatbots.",
+          "score": 42.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "Agentic AI could bring programmatic back to its roots in 2027",
-          "url": "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/",
-          "source": "MarTech",
-          "date": "2026-12-04T13:41:00.000Z",
-          "summary": "Expect renewed interest in curated inventory, more direct relationships with publishers, and fewer barriers to entry for smaller advertisers.",
-          "score": 25.5,
+          "title": "Agentic Commerce: Don't Panic, But Do Prepare, Says Forrester",
+          "url": "https://cxtoday.com/agentic-commerce-dont-panic-but-do-prepare-says-forrester",
+          "source": "CX Today",
+          "date": "2026-12-07T12:01:00.000Z",
+          "summary": "Forrester's Emily Pfeiffer explains why agentic commerce is behind the hype, why shoppers hold back, and how brands should prepare now.",
+          "score": 38.6,
           "alsoCoveredBy": []
         },
         {
-          "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
-          "url": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-04T13:59:30.000Z",
-          "summary": "As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it…",
-          "score": 19.8,
+          "title": "Foundation first: an agentic approach to foundation model development",
+          "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+          "source": "AWS Machine Learning",
+          "date": "2026-12-07T16:12:16.000Z",
+          "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself.",
+          "score": 36.7,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Why 65% of the Trust Work Behind One AI Agent Can Be Reused for the Next",
+          "url": "https://www.salesforce.com/blog/agentic-ai-trust-reuse/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-07T21:33:50.000Z",
+          "summary": "Getting your first AI agent into production is a big moment. Then the requests start: a second agent, a third, another team that wants one too. That’s when you find out…",
+          "score": 36.4,
           "alsoCoveredBy": []
         }
       ]
@@ -179,44 +179,44 @@
   ],
   "quickLinks": [
     {
-      "title": "Agentic coding outruns the processes meant to govern it",
-      "url": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/",
-      "source": "SiliconANGLE AI"
+      "title": "Salesforce Document Generation at Enterprise Scale Without the Admin Bottleneck",
+      "url": "https://www.salesforceben.com/salesforce-document-generation-at-enterprise-scale-without-the-admin-bottleneck/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-      "source": "SiliconANGLE AI"
+      "title": "Salesforce Connected Apps Are Being Replaced: What You Need to Do Now",
+      "url": "https://www.salesforceben.com/salesforce-connected-apps-are-being-replaced-what-you-need-to-do-now/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
-      "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
-      "source": "SiliconANGLE AI"
+      "title": "How Salesforce’s Help Agent Frees Up Admin Time",
+      "url": "https://www.salesforceben.com/how-salesforces-help-agent-frees-up-admin-time/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "title": "Deploying Salesforce's Native Contact Center Globally",
+      "url": "https://cxtoday.com/deploying-salesforces-native-contact-center-globally-cs-0262",
+      "source": "CX Today"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI"
+      "title": "How Salesforce Is Building an AI-First Back Office: Start Small, Measure, Scale",
+      "url": "https://www.salesforce.com/blog/ai-first-back-office/",
+      "source": "Salesforce Blog"
     },
     {
-      "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
-      "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
-      "source": "SiliconANGLE AI"
+      "title": "Build It, Watch It, Improve It: How Continuous Process Intelligence Transforms Every Salesforce Cloud",
+      "url": "https://www.salesforce.com/blog/build-it-watch-it-improve-it-how-continuous-process-intelligence-transforms-every-salesforce-cloud/",
+      "source": "Salesforce Blog"
     },
     {
-      "title": "Voice brings AI agent orchestration closer to customers",
-      "url": "https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud",
-      "url": "https://siliconangle.com/2026/12/03/ai-agent-surge-reshaping-aws-custom-silicon-awsreinvent/",
-      "source": "SiliconANGLE AI"
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "source": "AWS Machine Learning"
     }
   ]
 }
