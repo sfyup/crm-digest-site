@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-11T03:59:03.406Z",
+  "generatedAt": "2026-12-12T03:50:37.559Z",
   "stats": {
-    "considered": 2787,
-    "relevant": 92,
-    "featured": 14,
-    "quickLinks": 8,
+    "considered": 2791,
+    "relevant": 80,
+    "featured": 13,
+    "quickLinks": 9,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 705,
-    "minutes": 2.9375,
+    "words": 704,
+    "minutes": 2.933333333333333,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
+    "How AI Agents Are Changing Document Architecture in Salesforce — Salesforce Ben",
+    "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements — SiliconANGLE AI",
     "Microsoft Copilot in Dynamics 365 ERP apps now in public preview: Chat with Copilot in the apps you use every day — MS Dynamics 365 Blog",
-    "Salesforce Launches ‘Geminiforce’: New Integrations With Google Cloud — Salesforce Ben",
-    "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist — SiliconANGLE AI",
-    "The latest AI-powered martech news and releases — MarTech"
+    "Cut Enterprise AI Agent Costs Without Moving Data — Snowflake Blog"
   ],
   "sections": [
     {
@@ -25,21 +25,30 @@
       "label": "Salesforce",
       "items": [
         {
-          "title": "Salesforce Launches ‘Geminiforce’: New Integrations With Google Cloud",
-          "url": "https://www.salesforceben.com/salesforce-launches-geminiforce-new-integrations-with-google-cloud/",
+          "title": "How AI Agents Are Changing Document Architecture in Salesforce",
+          "url": "https://www.salesforceben.com/how-ai-agents-are-changing-document-architecture-in-salesforce/",
           "source": "Salesforce Ben",
-          "date": "2026-12-09T17:44:35.000Z",
-          "summary": "Salesforce and Google Cloud are today announcing Geminiforce, an expanded partnership between the two tech giants that connects the Gemini agent to Salesforce, Slack, and Tableau.",
-          "score": 83,
+          "date": "2026-12-11T12:41:31.000Z",
+          "summary": "Salesforce has made its records ready for AI agents. Most orgs’ quotes, contracts, and templates are still built for a person at a screen.",
+          "score": 109.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "42% of Salesforce Developers Rank Agentforce as Their Weakest Area",
-          "url": "https://www.salesforceben.com/42-of-salesforce-developers-rank-agentforce-as-their-weakest-area/",
+          "title": "One in Four Salesforce Developers Say AI Is Stunting Their Skills",
+          "url": "https://www.salesforceben.com/one-in-four-salesforce-developers-says-ai-is-stunting-their-skills/",
           "source": "Salesforce Ben",
-          "date": "2026-12-09T08:00:00.000Z",
-          "summary": "If you were to ask what a Salesforce Developer’s opinion on Agentforce was, you would probably get mixed results.",
-          "score": 69.1,
+          "date": "2026-12-11T15:38:57.000Z",
+          "summary": "AI is changing the way Salesforce Developers work, from generating Apex and writing JavaScript to troubleshooting errors and explaining unfamiliar concepts.",
+          "score": 62.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Are AI-Powered Admins Creating More Work for Salesforce Developers?",
+          "url": "https://www.salesforceben.com/are-ai-powered-admins-creating-more-work-for-salesforce-developers/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-11T15:32:23.000Z",
+          "summary": "With the rise of AI in recent history, the Salesforce development ecosystem has shifted significantly. This is something that the data from our 2026 SF Ben Developer Survey shows clearly.",
+          "score": 58.8,
           "alsoCoveredBy": []
         },
         {
@@ -48,7 +57,7 @@
           "source": "Salesforce Newsroom",
           "date": "2026-12-09T14:30:00.000Z",
           "summary": "Expanded partnership enables sellers to work with Salesforce from the Gemini agent, improves bidirectional integrations between Slack and Gemini, and brings Tableau visualizations into Gemini, while…",
-          "score": 55.5,
+          "score": 32.9,
           "alsoCoveredBy": []
         },
         {
@@ -57,16 +66,7 @@
           "source": "Salesforce Blog",
           "date": "2026-12-10T18:53:05.000Z",
           "summary": "A library of ready-to-use skills that helps AI coding agents navigate complex Revenue Cloud setup, configuration, and testing.",
-          "score": 42.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce’s Latest Security Requirement Changes: How Admins Can Prepare",
-          "url": "https://www.salesforceben.com/salesforces-latest-security-requirement-changes-how-admins-can-prepare/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-09T12:28:50.000Z",
-          "summary": "Recently, Salesforce emailed admins with the subject November Salesforce Platform Security Requirement Update, which contained last-minute updates to improve the security of the platform.",
-          "score": 39.7,
+          "score": 31.1,
           "alsoCoveredBy": []
         }
       ]
@@ -81,7 +81,7 @@
           "source": "MS Dynamics 365 Blog",
           "date": "2026-12-10T16:00:00.000Z",
           "summary": "Copilot is now in public preview in Dynamics 365 Finance and Supply Chain Management. Discover how users can access live ERP data, ask questions, and take supported actions without leaving their…",
-          "score": 89.5,
+          "score": 64.1,
           "alsoCoveredBy": []
         },
         {
@@ -90,16 +90,7 @@
           "source": "MS Dynamics 365 Blog",
           "date": "2026-12-09T15:00:00.000Z",
           "summary": "Discover the latest Dynamics 365 innovations bringing Copilot, agents, and business context together to help organizations transform business processes across sales, service, finance, and operations.",
-          "score": 54.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-          "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-10T16:00:00.000Z",
-          "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-          "score": 34.7,
+          "score": 32.6,
           "alsoCoveredBy": []
         }
       ]
@@ -114,7 +105,22 @@
           "source": "MarTech",
           "date": "2026-12-10T15:24:57.000Z",
           "summary": "AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves, according to two new surveys.",
-          "score": 49.9,
+          "score": 35.6,
+          "alsoCoveredBy": []
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "label": "Data Platforms",
+      "items": [
+        {
+          "title": "Cut Enterprise AI Agent Costs Without Moving Data | Snowflake",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/lower-ai-agent-costs-snowflake-aible",
+          "source": "Snowflake Blog",
+          "date": "2026-12-11T08:00:00.000Z",
+          "summary": "In an Aible lab test conducted in Snowflake, an Aible MVA agent ran the same analytics task at a fraction of an autonomous agent’s cost, and the raw data stayed in Snowflake.",
+          "score": 45.2,
           "alsoCoveredBy": []
         }
       ]
@@ -124,12 +130,30 @@
       "label": "AI",
       "items": [
         {
+          "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
+          "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-12T01:31:16.000Z",
+          "summary": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks.",
+          "score": 68.5,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist",
           "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
           "source": "SiliconANGLE AI",
           "date": "2026-12-10T22:50:41.000Z",
           "summary": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access…",
-          "score": 78.4,
+          "score": 57.8,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Amex: Why Trust Will Make or Break Agentic Commerce",
+          "url": "https://cxtoday.com/amex-why-trust-will-make-or-break-agentic-commerce",
+          "source": "CX Today",
+          "date": "2026-12-11T12:01:00.000Z",
+          "summary": "Amex's Elizabeth Stevenson says liability and customer control will decide whether shoppers trust AI agents with agentic commerce.",
+          "score": 44.5,
           "alsoCoveredBy": []
         },
         {
@@ -138,34 +162,7 @@
           "source": "CX Today",
           "date": "2026-12-10T12:01:00.000Z",
           "summary": "Adobe’s Q4 earnings reveal a sharper CX signal: agentic AI is becoming an accountability, governance, and pricing test for enterprises.",
-          "score": 45.5,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-          "source": "AWS Machine Learning",
-          "date": "2026-12-10T22:29:27.000Z",
-          "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language.",
-          "score": 37.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "How agentic AI enables self-healing websites",
-          "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
-          "source": "MarTech",
-          "date": "2026-12-09T13:24:00.000Z",
-          "summary": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue.",
-          "score": 34.3,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Instinct brings its AI agent to Google Messages with RCS support",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-10T16:39:55.000Z",
-          "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-          "score": 32,
+          "score": 31.9,
           "alsoCoveredBy": []
         }
       ]
@@ -173,44 +170,49 @@
   ],
   "quickLinks": [
     {
-      "title": "Salesforce Suspends Intellistack’s Connected Apps After New Security Incident",
-      "url": "https://www.salesforceben.com/salesforce-suspends-intellistacks-connected-apps-after-new-security-incident/",
+      "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
+      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+      "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "Salesforce Launches ‘Geminiforce’: New Integrations With Google Cloud",
+      "url": "https://www.salesforceben.com/salesforce-launches-geminiforce-new-integrations-with-google-cloud/",
       "source": "Salesforce Ben"
     },
     {
-      "title": "What Happens When a Customer Emails a Closed Salesforce Case? A Decision Guide for Admins",
-      "url": "https://www.salesforceben.com/what-happens-when-a-customer-emails-a-closed-salesforce-case-a-decision-guide-for-admins/",
+      "title": "Salesforce AI Attacks Are Coming: Here’s How to Prepare in 2027",
+      "url": "https://www.salesforceben.com/salesforce-ai-attacks-are-coming-heres-how-to-prepare-in-2027/",
       "source": "Salesforce Ben"
     },
     {
-      "title": "Every Salesforce Deadline Admins Can’t Miss Before Summer ‘27",
-      "url": "https://www.salesforceben.com/every-salesforce-deadline-admins-cant-miss-before-summer-27/",
+      "title": "42% of Salesforce Developers Rank Agentforce as Their Weakest Area",
+      "url": "https://www.salesforceben.com/42-of-salesforce-developers-rank-agentforce-as-their-weakest-area/",
       "source": "Salesforce Ben"
     },
     {
-      "title": "Making Dreamforce Partners Count With These Innovative Companies",
-      "url": "https://www.salesforce.com/blog/small-business/dreamforce-partnerships-for-small-business/",
-      "source": "Salesforce Blog"
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "Field Service Scheduling & Optimization in the Agentforce Era",
-      "url": "https://www.salesforce.com/blog/architecting-for-agentic-scheduling/",
-      "source": "Salesforce Blog"
+      "title": "Martech in 2027 – why knowing what not to build is becoming a competitive advantage",
+      "url": "https://diginomica.com/martech-2027-why-knowing-what-not-build-becoming-competitive-advantage",
+      "source": "Diginomica"
     },
     {
-      "title": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
-      "url": "https://www.salesforce.com/news/linked-content/smallbusinessloans-launches-alto-an-ai-agent-powered-by-salesforce-to-modernize-small-business-marketplace-experiences/",
-      "source": "Salesforce Newsroom"
+      "title": "Can CDPs Help Secure the Customer Data Layer Behind AI-Powered CX?",
+      "url": "https://cxtoday.com/can-cdps-help-securing-the-customer-data-layer-behind-ai-powered-cx",
+      "source": "CX Today"
     },
     {
-      "title": "Microsoft named a Leader in the 2026 IDC MarketScape for AI-Enabled Manufacturing ERP",
-      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/10/microsoft-named-a-leader-in-the-2026-idc-marketscape-for-ai-enabled-manufacturing-erp/",
-      "source": "MS Dynamics 365 Blog"
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning"
     },
     {
-      "title": "Forrester TEI Model: 190% ROI with Observe by Snowflake",
-      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/forrester-tei-observe-snowflake-roi",
-      "source": "Snowflake Blog"
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch AI"
     }
   ]
 }
