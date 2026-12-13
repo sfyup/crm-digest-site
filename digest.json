@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T03:50:37.559Z",
+  "generatedAt": "2026-12-13T02:28:43.186Z",
   "stats": {
     "considered": 2791,
-    "relevant": 80,
-    "featured": 13,
-    "quickLinks": 9,
+    "relevant": 55,
+    "featured": 14,
+    "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 704,
-    "minutes": 2.933333333333333,
+    "words": 724,
+    "minutes": 3.0166666666666666,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
@@ -30,7 +30,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-11T12:41:31.000Z",
           "summary": "Salesforce has made its records ready for AI agents. Most orgs’ quotes, contracts, and templates are still built for a person at a screen.",
-          "score": 109.9,
+          "score": 79.1,
           "alsoCoveredBy": []
         },
         {
@@ -39,7 +39,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-11T15:38:57.000Z",
           "summary": "AI is changing the way Salesforce Developers work, from generating Apex and writing JavaScript to troubleshooting errors and explaining unfamiliar concepts.",
-          "score": 62.9,
+          "score": 45.9,
           "alsoCoveredBy": []
         },
         {
@@ -48,16 +48,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-11T15:32:23.000Z",
           "summary": "With the rise of AI in recent history, the Salesforce development ecosystem has shifted significantly. This is something that the data from our 2026 SF Ben Developer Survey shows clearly.",
-          "score": 58.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
-          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
-          "source": "Salesforce Newsroom",
-          "date": "2026-12-09T14:30:00.000Z",
-          "summary": "Expanded partnership enables sellers to work with Salesforce from the Gemini agent, improves bidirectional integrations between Slack and Gemini, and brings Tableau visualizations into Gemini, while…",
-          "score": 32.9,
+          "score": 42.9,
           "alsoCoveredBy": []
         },
         {
@@ -66,7 +57,7 @@
           "source": "Salesforce Blog",
           "date": "2026-12-10T18:53:05.000Z",
           "summary": "A library of ready-to-use skills that helps AI coding agents navigate complex Revenue Cloud setup, configuration, and testing.",
-          "score": 31.1,
+          "score": 19.9,
           "alsoCoveredBy": []
         }
       ]
@@ -81,16 +72,7 @@
           "source": "MS Dynamics 365 Blog",
           "date": "2026-12-10T16:00:00.000Z",
           "summary": "Copilot is now in public preview in Dynamics 365 Finance and Supply Chain Management. Discover how users can access live ERP data, ask questions, and take supported actions without leaving their…",
-          "score": 64.1,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Delivering the next wave of agentic business processes in Dynamics 365",
-          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/",
-          "source": "MS Dynamics 365 Blog",
-          "date": "2026-12-09T15:00:00.000Z",
-          "summary": "Discover the latest Dynamics 365 innovations bringing Copilot, agents, and business context together to help organizations transform business processes across sales, service, finance, and operations.",
-          "score": 32.6,
+          "score": 40,
           "alsoCoveredBy": []
         }
       ]
@@ -105,7 +87,25 @@
           "source": "MarTech",
           "date": "2026-12-10T15:24:57.000Z",
           "summary": "AI is increasing tech workers' workload and stress, and is more of a hassle than doing the job themselves, according to two new surveys.",
-          "score": 35.6,
+          "score": 22.1,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Martech in 2027 – why knowing what not to build is becoming a competitive advantage",
+          "url": "https://diginomica.com/martech-2027-why-knowing-what-not-build-becoming-competitive-advantage",
+          "source": "Diginomica",
+          "date": "2026-12-11T09:29:04.000Z",
+          "summary": "The Martech for 2027 report is out, and if you take away anything from it, take this: the ability to build something doesn’t mean you should, and the ability to build faster doesn’t necessarily…",
+          "score": 20.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Can CDPs Help Secure the Customer Data Layer Behind AI-Powered CX?",
+          "url": "https://cxtoday.com/can-cdps-help-securing-the-customer-data-layer-behind-ai-powered-cx",
+          "source": "CX Today",
+          "date": "2026-12-11T09:01:00.000Z",
+          "summary": "CDPs could help CX leaders control AI access to customer data as encryption concerns grow, Content Guru told CX Today on CRM, ERP and MCP.",
+          "score": 19.9,
           "alsoCoveredBy": []
         }
       ]
@@ -120,7 +120,7 @@
           "source": "Snowflake Blog",
           "date": "2026-12-11T08:00:00.000Z",
           "summary": "In an Aible lab test conducted in Snowflake, an Aible MVA agent ran the same analytics task at a fraction of an autonomous agent’s cost, and the raw data stayed in Snowflake.",
-          "score": 45.2,
+          "score": 31.8,
           "alsoCoveredBy": []
         }
       ]
@@ -135,7 +135,16 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-12T01:31:16.000Z",
           "summary": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks.",
-          "score": 68.5,
+          "score": 51.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-12T18:00:00.000Z",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure…",
+          "score": 46.1,
           "alsoCoveredBy": []
         },
         {
@@ -144,7 +153,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-10T22:50:41.000Z",
           "summary": "Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access…",
-          "score": 57.8,
+          "score": 38.3,
           "alsoCoveredBy": []
         },
         {
@@ -153,16 +162,16 @@
           "source": "CX Today",
           "date": "2026-12-11T12:01:00.000Z",
           "summary": "Amex's Elizabeth Stevenson says liability and customer control will decide whether shoppers trust AI agents with agentic commerce.",
-          "score": 44.5,
+          "score": 31.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "Adobe’s Agentic AI Push Forces a Reckoning for CX Accountability",
-          "url": "https://cxtoday.com/adobes-agentic-ai-push-forces-a-reckoning-for-cx-accountability",
-          "source": "CX Today",
-          "date": "2026-12-10T12:01:00.000Z",
-          "summary": "Adobe’s Q4 earnings reveal a sharper CX signal: agentic AI is becoming an accountability, governance, and pricing test for enterprises.",
-          "score": 31.9,
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-12T17:27:55.000Z",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "score": 25.9,
           "alsoCoveredBy": []
         }
       ]
@@ -170,24 +179,14 @@
   ],
   "quickLinks": [
     {
-      "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
-      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Salesforce Launches ‘Geminiforce’: New Integrations With Google Cloud",
-      "url": "https://www.salesforceben.com/salesforce-launches-geminiforce-new-integrations-with-google-cloud/",
-      "source": "Salesforce Ben"
-    },
-    {
       "title": "Salesforce AI Attacks Are Coming: Here’s How to Prepare in 2027",
       "url": "https://www.salesforceben.com/salesforce-ai-attacks-are-coming-heres-how-to-prepare-in-2027/",
       "source": "Salesforce Ben"
     },
     {
-      "title": "42% of Salesforce Developers Rank Agentforce as Their Weakest Area",
-      "url": "https://www.salesforceben.com/42-of-salesforce-developers-rank-agentforce-as-their-weakest-area/",
-      "source": "Salesforce Ben"
+      "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
+      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
+      "source": "SiliconANGLE AI"
     },
     {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -195,13 +194,8 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Martech in 2027 – why knowing what not to build is becoming a competitive advantage",
-      "url": "https://diginomica.com/martech-2027-why-knowing-what-not-build-becoming-competitive-advantage",
-      "source": "Diginomica"
-    },
-    {
-      "title": "Can CDPs Help Secure the Customer Data Layer Behind AI-Powered CX?",
-      "url": "https://cxtoday.com/can-cdps-help-securing-the-customer-data-layer-behind-ai-powered-cx",
+      "title": "Adobe’s Agentic AI Push Forces a Reckoning for CX Accountability",
+      "url": "https://cxtoday.com/adobes-agentic-ai-push-forces-a-reckoning-for-cx-accountability",
       "source": "CX Today"
     },
     {
@@ -210,9 +204,19 @@
       "source": "AWS Machine Learning"
     },
     {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch AI"
+      "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/",
+      "source": "MS Dynamics 365 Blog"
+    },
+    {
+      "title": "How Traackr built AI-native creator marketing on Databricks",
+      "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+      "source": "Databricks Blog"
+    },
+    {
+      "title": "WSO2 becomes Choreo Labs as CEO Harry Ault takes its open source credentials into the AI agent governance scramble",
+      "url": "https://diginomica.com/wso2-becomes-choreo-labs-ceo-harry-ault-takes-its-open-source-credentials-ai-agent-governance",
+      "source": "Diginomica"
     }
   ]
 }
