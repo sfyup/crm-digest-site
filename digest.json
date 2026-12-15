@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-14T02:14:48.719Z",
+  "generatedAt": "2026-12-15T08:06:18.454Z",
   "stats": {
-    "considered": 2791,
-    "relevant": 29,
+    "considered": 2798,
+    "relevant": 36,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 656,
-    "minutes": 2.7333333333333334,
+    "words": 710,
+    "minutes": 2.9583333333333335,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "How AI Agents Are Changing Document Architecture in Salesforce — Salesforce Ben",
-    "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements — SiliconANGLE AI",
-    "Placer.ai goes real-time with Databricks — Databricks Blog",
-    "Martech in 2027 – why knowing what not to build is becoming a competitive advantage — Diginomica"
+    "5 Signs Your Salesforce Telephony Is Creating Technical Debt — Salesforce Ben",
+    "How to protect your data layer from martech vendor lock-in — MarTech",
+    "Google releases new Gemini agent, major Gemini Live upgrade — SiliconANGLE AI",
+    "ETL vs. ELT vs. Zero-ETL: What Changes for SAP Data Teams — Snowflake Blog"
   ],
   "sections": [
     {
@@ -25,45 +25,48 @@
       "label": "Salesforce",
       "items": [
         {
-          "title": "How AI Agents Are Changing Document Architecture in Salesforce",
-          "url": "https://www.salesforceben.com/how-ai-agents-are-changing-document-architecture-in-salesforce/",
+          "title": "5 Signs Your Salesforce Telephony Is Creating Technical Debt",
+          "url": "https://www.salesforceben.com/5-signs-your-salesforce-telephony-is-creating-technical-debt/",
           "source": "Salesforce Ben",
-          "date": "2026-12-11T12:41:31.000Z",
-          "summary": "Salesforce has made its records ready for AI agents. Most orgs’ quotes, contracts, and templates are still built for a person at a screen.",
-          "score": 46.8,
+          "date": "2026-12-14T15:28:13.000Z",
+          "summary": "Every Salesforce Admin knows what technical debt looks like – it’s the workflow someone built in 2014 that nobody dares touch, the custom object with three fields nobody uses, or the Process Builder…",
+          "score": 59.5,
           "alsoCoveredBy": []
         },
         {
-          "title": "One in Four Salesforce Developers Say AI Is Stunting Their Skills",
-          "url": "https://www.salesforceben.com/one-in-four-salesforce-developers-says-ai-is-stunting-their-skills/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-11T15:38:57.000Z",
-          "summary": "AI is changing the way Salesforce Developers work, from generating Apex and writing JavaScript to troubleshooting errors and explaining unfamiliar concepts.",
-          "score": 28.1,
+          "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
+          "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+          "source": "Salesforce Newsroom",
+          "date": "2026-12-14T16:00:00.000Z",
+          "summary": "New pilot brings live video and voice guidance to SharkNinja’s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.",
+          "score": 55.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "Are AI-Powered Admins Creating More Work for Salesforce Developers?",
-          "url": "https://www.salesforceben.com/are-ai-powered-admins-creating-more-work-for-salesforce-developers/",
+          "title": "The Most Impactful Salesforce Flow Features of the Past 12 Months",
+          "url": "https://www.salesforceben.com/the-most-impactful-salesforce-flow-features-of-the-past-12-months/",
           "source": "Salesforce Ben",
-          "date": "2026-12-11T15:32:23.000Z",
-          "summary": "With the rise of AI in recent history, the Salesforce development ecosystem has shifted significantly. This is something that the data from our 2026 SF Ben Developer Survey shows clearly.",
-          "score": 26.2,
+          "date": "2026-12-14T13:00:00.000Z",
+          "summary": "If Salesforce kept a naughty-or-nice list for Flow, 2026 landed firmly on the nice side. This was the year many of our favorite workarounds finally got retired.",
+          "score": 54.1,
           "alsoCoveredBy": []
-        }
-      ]
-    },
-    {
-      "key": "crm",
-      "label": "CRM Platforms",
-      "items": [
+        },
         {
-          "title": "Turn quality insights into growth with coaching and development in the Quality Evaluation Agent",
-          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/11/quality-evaluation-agent-coaching-development/",
-          "source": "MS Dynamics 365 Blog",
-          "date": "2026-12-11T16:30:00.000Z",
-          "summary": "Learn how the Quality Evaluation Agent in Dynamics 365 Contact Center turns quality insights into coaching and development opportunities.",
-          "score": 10.5,
+          "title": "Stop Chasing the Best AI Model for Salesforce",
+          "url": "https://www.salesforceben.com/stop-chasing-the-best-ai-model-for-salesforce/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-14T10:00:00.000Z",
+          "summary": "While the model is important, it’s not nearly as important as the tooling that it has access to. Drastic improvements to model performance are driven by the harness that uses it.",
+          "score": 52,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "From Clicks to Code: AI-Powered Building for Salesforce Admins and Developers",
+          "url": "https://www.salesforce.com/blog/ai-building-tools-salesforce-admins-developers/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-14T15:59:00.000Z",
+          "summary": "Builder Central and Quick Pages are now generally available, bringing AI to every Salesforce builder, from clicks to code, with your org’s security built in.",
+          "score": 27.5,
           "alsoCoveredBy": []
         }
       ]
@@ -73,21 +76,12 @@
       "label": "Marketing Tech",
       "items": [
         {
-          "title": "Martech in 2027 – why knowing what not to build is becoming a competitive advantage",
-          "url": "https://diginomica.com/martech-2027-why-knowing-what-not-build-becoming-competitive-advantage",
-          "source": "Diginomica",
-          "date": "2026-12-11T09:29:04.000Z",
-          "summary": "The Martech for 2027 report is out, and if you take away anything from it, take this: the ability to build something doesn’t mean you should, and the ability to build faster doesn’t necessarily…",
-          "score": 11.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Can CDPs Help Secure the Customer Data Layer Behind AI-Powered CX?",
-          "url": "https://cxtoday.com/can-cdps-help-securing-the-customer-data-layer-behind-ai-powered-cx",
-          "source": "CX Today",
-          "date": "2026-12-11T09:01:00.000Z",
-          "summary": "CDPs could help CX leaders control AI access to customer data as encryption concerns grow, Content Guru told CX Today on CRM, ERP and MCP.",
-          "score": 11.3,
+          "title": "How to protect your data layer from martech vendor lock-in",
+          "url": "https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/",
+          "source": "MarTech",
+          "date": "2026-12-14T13:41:00.000Z",
+          "summary": "Consolidation among customer data platforms and marketing clouds makes decoupled architectures and strict exit clauses essential for marketing ops.",
+          "score": 44.3,
           "alsoCoveredBy": []
         }
       ]
@@ -97,30 +91,30 @@
       "label": "Data Platforms",
       "items": [
         {
-          "title": "Placer.ai goes real-time with Databricks",
-          "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-          "source": "Databricks Blog",
-          "date": "2026-12-13T05:19:24.000Z",
-          "summary": "Placer.ai helps retailers, commercial real estate firms and local governments understand...",
-          "score": 18.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Cut Enterprise AI Agent Costs Without Moving Data | Snowflake",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/lower-ai-agent-costs-snowflake-aible",
+          "title": "ETL vs. ELT vs. Zero-ETL: What Changes for SAP Data Teams",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/etl-vs-elt-vs-zero-etl-sap",
           "source": "Snowflake Blog",
-          "date": "2026-12-11T08:00:00.000Z",
-          "summary": "In an Aible lab test conducted in Snowflake, an Aible MVA agent ran the same analytics task at a fraction of an autonomous agent’s cost, and the raw data stayed in Snowflake.",
-          "score": 17.7,
+          "date": "2026-12-14T08:00:00.000Z",
+          "summary": "Compare ETL, ELT and Zero-ETL for SAP data, and see how SAP BDC Connect for Snowflake reduces pipelines while preserving business context for AI.",
+          "score": 27,
           "alsoCoveredBy": []
         },
         {
-          "title": "How Traackr built AI-native creator marketing on Databricks",
-          "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
+          "title": "Real-time speed, real-world results: What’s new in Lakehouse//RT",
+          "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
           "source": "Databricks Blog",
-          "date": "2026-12-11T21:00:00.000Z",
-          "summary": "Creator marketing has become one of the most data-intensive channels a brand runs...",
-          "score": 10.7,
+          "date": "2026-12-14T19:56:20.000Z",
+          "summary": "Since launching&nbsp;Lakehouse//RT at Data + AI Summit 2026, over 1,000 organizations...",
+          "score": 24.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "AI in Travel: Data, Not Models, Drives ROI | Snowflake",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-in-travel-data-foundation",
+          "source": "Snowflake Blog",
+          "date": "2026-12-14T17:00:00.000Z",
+          "summary": "AI in travel pays off when data stops being fragmented. See how Marriott, Accor, Jet2 and TUI built the data foundation to turn AI into business results.",
+          "score": 23.6,
           "alsoCoveredBy": []
         }
       ]
@@ -130,48 +124,48 @@
       "label": "AI",
       "items": [
         {
-          "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements",
-          "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+          "title": "Google releases new Gemini agent, major Gemini Live upgrade",
+          "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
           "source": "SiliconANGLE AI",
-          "date": "2026-12-12T01:31:16.000Z",
-          "summary": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks.",
-          "score": 34.6,
+          "date": "2026-12-14T23:43:02.000Z",
+          "summary": "Google LLC today started rolling out a major update to its Gemini artificial intelligence app for consumers. The release introduces an AI agent that users can access through a new “Agent” tab.",
+          "score": 40.2,
           "alsoCoveredBy": []
         },
         {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-12T18:00:00.000Z",
-          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure…",
-          "score": 33.6,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Claude users’ biggest request is AI safety",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-13T19:33:17.000Z",
-          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-          "score": 31.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-12T17:27:55.000Z",
-          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-          "score": 18.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Amex: Why Trust Will Make or Break Agentic Commerce",
-          "url": "https://cxtoday.com/amex-why-trust-will-make-or-break-agentic-commerce",
+          "title": "UJET: Why Agentic Orchestration Is CX AI’s Next Test",
+          "url": "https://cxtoday.com/ujet-why-agentic-orchestration-is-cx-ais-next-test-ujet-cs-0190",
           "source": "CX Today",
-          "date": "2026-12-11T12:01:00.000Z",
-          "summary": "Amex's Elizabeth Stevenson says liability and customer control will decide whether shoppers trust AI agents with agentic commerce.",
-          "score": 18.7,
+          "date": "2026-12-14T13:31:00.000Z",
+          "summary": "Why CX leaders should watch UJET’s AXO: CX Today explains how agentic orchestration uses AI to cut software, collapse silos and show ROI.",
+          "score": 35.6,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+          "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-14T22:27:53.000Z",
+          "summary": "ChatGPT developer OpenAI Group PBC today launched Skydive, a new interface in its ChatGPT desktop app for macOS designed to operate a user’s computer in real time. Speed is the main selling point.",
+          "score": 35.6,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "AI agents force us to think beyond the next step in the process - and decide what the enterprise is actually for",
+          "url": "https://diginomica.com/ai-agents-force-us-think-beyond-next-step-process-and-decide-what-enterprise-actually",
+          "source": "Diginomica",
+          "date": "2026-12-14T10:10:59.000Z",
+          "summary": "AI agents have been the technology obsession of 2026 – from worker replacement and human-in-the-loop to existential risk and… Muse.",
+          "score": 28.1,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "What's to be done about the “astounding” lack of agentic AI control in most organizations?",
+          "url": "https://diginomica.com/whats-be-done-about-astounding-lack-agentic-ai-control-most-organizations",
+          "source": "Diginomica",
+          "date": "2026-12-14T08:30:01.000Z",
+          "summary": "The CEO of security specialist reckons many users are making a mess of their agentic AI implementations. What does he advise?",
+          "score": 27.4,
           "alsoCoveredBy": []
         }
       ]
@@ -179,44 +173,44 @@
   ],
   "quickLinks": [
     {
-      "title": "Salesforce AI Attacks Are Coming: Here’s How to Prepare in 2027",
-      "url": "https://www.salesforceben.com/salesforce-ai-attacks-are-coming-heres-how-to-prepare-in-2027/",
+      "title": "Salesforce Developer Career Satisfaction Is Growing: Why?",
+      "url": "https://www.salesforceben.com/salesforce-developer-career-satisfaction-is-growing-why/",
       "source": "Salesforce Ben"
     },
     {
-      "title": "Anthropic shares AI risk update based on data from internal ‘Model 7’",
-      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/",
-      "source": "SiliconANGLE AI"
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News"
     },
     {
-      "title": "2026 Was the Year CX AI Had To Prove Itself",
-      "url": "https://cxtoday.com/2026-was-the-year-cx-ai-had-to-prove-itself",
-      "source": "CX Today"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "source": "TechCrunch AI"
     },
     {
-      "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
-      "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-      "source": "Databricks Blog"
+      "title": "What Do You Need in a Mobile CRM For Your Small Business? We’ve Got the List",
+      "url": "https://www.salesforce.com/blog/small-business/mobile-crm-for-small-business/",
+      "source": "Salesforce Blog"
     },
     {
-      "title": "WSO2 becomes Choreo Labs as CEO Harry Ault takes its open source credentials into the AI agent governance scramble",
-      "url": "https://diginomica.com/wso2-becomes-choreo-labs-ceo-harry-ault-takes-its-open-source-credentials-ai-agent-governance",
+      "title": "Enterprise hits and misses - are CIOs fed up with AI security scaremongering? Let's check the data. Plus: a year end agentic challenge - where is the control, and the ROI?",
+      "url": "https://diginomica.com/enterprise-hits-and-misses-are-cios-fed-ai-security-scaremongering-lets-check-data-and-get-some",
       "source": "Diginomica"
     },
     {
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "source": "AWS Machine Learning"
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "Your job descriptions are an untapped marketing channel",
-      "url": "https://martech.org/your-job-descriptions-are-an-untapped-marketing-channel/",
-      "source": "MarTech"
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+      "source": "Databricks Blog"
     }
   ]
 }
