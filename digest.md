@@ -4,32 +4,32 @@
 
 ## The 60-second version
 
-- Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available — Salesforce Newsroom
+- Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions — Salesforce Ben
+- Meet 365agents – AI Agents That See Your Screen and Answer Calls — CX Today
 - Snowflake Storage for Iceberg Tables: Open and Always Yours — Snowflake Blog
-- AI agent swarm startup All Purpose raises $180M from prominent investors — SiliconANGLE AI
 - Your CRM Is Moving as the Desktop Battle Heats Up. Is Your Data Ready? — CX Today
 
 ## Salesforce
 
-**[Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available](https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/)**
-Run campaigns, manage quotes, and serve B2B buyers directly in Claude, grounded in live Salesforce data and governed by the permissions you already use.
-<sub>Salesforce Newsroom · Dec 15</sub>
+**[Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions](https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/)**
+Salesforce has announced a new and expanded marketing portfolio, bringing AI into every tool and feature.
+<sub>Salesforce Ben · Dec 16</sub>
 
-**[5 Signs Your Salesforce Telephony Is Creating Technical Debt](https://www.salesforceben.com/5-signs-your-salesforce-telephony-is-creating-technical-debt/)**
-Every Salesforce Admin knows what technical debt looks like – it’s the workflow someone built in 2014 that nobody dares touch, the custom object with three fields nobody uses, or the Process Builder…
-<sub>Salesforce Ben · Dec 14</sub>
+**[Salesforce stitches AI tools into Marketing Cloud. Now what?](https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/)**
+Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI.
+<sub>MarTech · Dec 16</sub>
 
-**[Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce](https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/)**
-New pilot brings live video and voice guidance to SharkNinja’s mobile support assistant, helping customers set up their AutoBarista step by step using just their smartphone camera.
-<sub>Salesforce Newsroom · Dec 14</sub>
+**[Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI](https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/)**
+Salesforce unveils a new marketing portfolio, including new solutions like AEO discovery and AI customer research, giving marketers new ways to understand and influence buying decisions.
+<sub>Salesforce Newsroom · Dec 16</sub>
 
-**[The Most Impactful Salesforce Flow Features of the Past 12 Months](https://www.salesforceben.com/the-most-impactful-salesforce-flow-features-of-the-past-12-months/)**
-If Salesforce kept a naughty-or-nice list for Flow, 2026 landed firmly on the nice side. This was the year many of our favorite workarounds finally got retired.
-<sub>Salesforce Ben · Dec 14</sub>
+**[Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!](https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/)**
+Spring ‘27 preview orgs are live, and it’s time for a preview party! This exciting time, when changes become available in preview orgs, is about to kick off.
+<sub>Salesforce Ben · Dec 16</sub>
 
-**[Stop Chasing the Best AI Model for Salesforce](https://www.salesforceben.com/stop-chasing-the-best-ai-model-for-salesforce/)**
-While the model is important, it’s not nearly as important as the tooling that it has access to. Drastic improvements to model performance are driven by the harness that uses it.
-<sub>Salesforce Ben · Dec 14</sub>
+**[Curative’s $24M AI Bill Raises Questions Over the Cost of Ditching Salesforce](https://www.salesforceben.com/curatives-24m-ai-bill-raises-questions-over-the-cost-of-ditching-salesforce/)**
+The “SaaSpocalyse” has been one of the biggest talking points in the Salesforce ecosystem in 2026, with health insurer Curative emerging as a prominent example of a company supposedly ditching…
+<sub>Salesforce Ben · Dec 16</sub>
 
 ## CRM Platforms
 
@@ -37,9 +37,11 @@ While the model is important, it’s not nearly as important as the tooling that
 Salesforce, Google Cloud, ZoomInfo and Zendesk show why CRM data quality, residency and AI assistants matter for CX, CX Today.
 <sub>CX Today · Dec 15</sub>
 
-**[Outcome-Based AI Contracts: Baselines, Attribution and Exclusions](https://cxtoday.com/outcome-based-ai-contracts-baselines-attribution-and-exclusions)**
-Why CX buyers need clear AI contract baselines, attribution and exclusions before paying outcome-based fees from Salesforce, Zendesk, Intercom and HubSpot.
-<sub>CX Today · Dec 15</sub>
+## Marketing Tech
+
+**[Personalization vs. relevance: What marketers get wrong](https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/)**
+Personalization isn't enough anymore, it's time to think about relevance. We sit down with Alexi Hatch, CMO at Acoustic, to discuss the distinction.
+<sub>MarTech · Dec 16</sub>
 
 ## Data Platforms
 
@@ -53,6 +55,10 @@ Snowflake and Core42 sign an MoU to explore a sovereign offering of Snowflake's 
 
 ## AI
 
+**[Meet 365agents – AI Agents That See Your Screen and Answer Calls](https://cxtoday.com/test-meet-365agents-ai-agents-that-see-your-screen-and-answer-calls-365agents-cs-0266)**
+365agents’ AI agents see screens and answer calls in Mitel, Teams and Webex, helping buyers cut contact centre costs, CX Today reports.
+<sub>CX Today · Dec 16</sub>
+
 **[AI agent swarm startup All Purpose raises $180M from prominent investors](https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/)**
 Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion.
 <sub>SiliconANGLE AI · Dec 15</sub>
@@ -61,29 +67,25 @@ Artificial intelligence startup All Purpose Inc. today announced that it has sec
 Why live AI agent audits matter for CX: CX Today shows how to log escalations, permissions, CRM actions and compliance evidence.
 <sub>CX Today · Dec 15</sub>
 
+**[Adobe wants to make brand websites more accessible to personal AI agents. Here's why it matters](https://diginomica.com/adobe-wants-make-brand-websites-more-accessible-personal-ai-agents-heres-why-it-matters)**
+Consumers are increasingly turning to personal AI agents to research products, compare brands, and make purchases. But are brands ready for this type of interaction?
+<sub>Diginomica · Dec 16</sub>
+
 **[Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)**
 Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
 <sub>TechCrunch AI · Dec 15</sub>
 
-**[Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations](https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/)**
-Creatio Inc., maker of an artificial intelligence-powered customer relationship management and workflow automation platform, today introduced a set of AI agents designed to automate much of the work…
-<sub>SiliconANGLE AI · Dec 15</sub>
-
-**[AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)**
-AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
-<sub>TechCrunch AI · Dec 15</sub>
-
 ## Also worth a click
 
-- [How to protect your data layer from martech vendor lock-in](https://martech.org/how-to-protect-your-data-layer-from-martech-vendor-lock-in/) — *MarTech*
-- [1.83 Trillion Tokens Later: 5 Lessons from Scaling Enterprise AI at Salesforce](https://www.salesforce.com/blog/enterprise-ai-inference/) — *Salesforce Blog*
-- [Google releases new Gemini agent, major Gemini Live upgrade](https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/) — *SiliconANGLE AI*
-- [Building Databricks’ cross-cloud billing and rating engine](https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine) — *Databricks Blog*
-- [OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac](https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/) — *SiliconANGLE AI*
-- [UJET: Why Agentic Orchestration Is CX AI’s Next Test](https://cxtoday.com/ujet-why-agentic-orchestration-is-cx-ais-next-test-ujet-cs-0190) — *CX Today*
-- [Salesforce Developer Career Satisfaction Is Growing: Why?](https://www.salesforceben.com/salesforce-developer-career-satisfaction-is-growing-why/) — *Salesforce Ben*
-- [Ask don’t wait: four ways organizations are putting Databricks Genie to work](https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work) — *Databricks Blog*
+- [Salesforce Consultancy Developers Face Nearly 2x the Rework of In-House Teams](https://www.salesforceben.com/salesforce-consultancy-developers-face-nearly-2x-the-rework-of-in-house-teams/) — *Salesforce Ben*
+- [Can Salesforce’s Buying Spree Fix Marketing's AI ROI Problem?](https://cxtoday.com/can-salesforces-buying-spree-fix-marketings-ai-roi-problem) — *CX Today*
+- [Re-marketing Marketing Cloud - how Salesforce plans to breathe AI-enabled life into its Marketing play](https://diginomica.com/re-marketing-marketing-cloud-how-salesforce-plans-breathe-ai-enabled-life-its-marketing-play) — *Diginomica*
+- [Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available](https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/) — *Salesforce Newsroom*
+- [How Do Salesforce’s Unified Testing APIs Work? Use Cases and Best Practices](https://www.salesforceben.com/how-do-salesforces-unified-testing-apis-work-use-cases-and-best-practices/) — *Salesforce Ben*
+- [The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations](https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/) — *Salesforce Blog*
+- [Agents at Work, at Home, and the Human Premium: Salesforce Leaders’ 2027 Predictions](https://www.salesforce.com/news/stories/future-of-salesforce/) — *Salesforce Newsroom*
+- [Salesforce Named a Leader in the 2026 Gartner® Magic Quadrant™ for AI-Augmented Low-Code Application Platforms](https://www.salesforce.com/blog/leader-2026-gartner-magic-quadrant-ai-augmented-low-code-application-platforms/) — *Salesforce Blog*
 
 ---
 
-<sub>Every headline links to its original source. 2804 items scanned from 21/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>
+<sub>Every headline links to its original source. 2808 items scanned from 21/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>
