@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-16T20:05:13.381Z",
+  "generatedAt": "2026-12-17T16:59:36.878Z",
   "stats": {
-    "considered": 2808,
-    "relevant": 83,
+    "considered": 2811,
+    "relevant": 89,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 686,
-    "minutes": 2.8583333333333334,
+    "words": 627,
+    "minutes": 2.6125,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions — Salesforce Ben",
-    "Meet 365agents – AI Agents That See Your Screen and Answer Calls — CX Today",
-    "Snowflake Storage for Iceberg Tables: Open and Always Yours — Snowflake Blog",
-    "Your CRM Is Moving as the Desktop Battle Heats Up. Is Your Data Ready? — CX Today"
+    "Salesforce Agentforce Specialist Certification Guide & Tips — Salesforce Ben",
+    "HubSpot updates: The self-updating CRM takes shape — MarTech",
+    "The latest AI-powered martech news and releases — MarTech",
+    "Panzura opens enterprise file systems to AI agents with real-time security — SiliconANGLE AI"
   ],
   "sections": [
     {
@@ -25,12 +25,30 @@
       "label": "Salesforce",
       "items": [
         {
+          "title": "Salesforce Agentforce Specialist Certification Guide & Tips",
+          "url": "https://www.salesforceben.com/salesforce-agentforce-specialist-certification-guide-tips/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-17T15:17:56.000Z",
+          "summary": "The Salesforce Agentforce Specialist certification is a deep-dive-style certification into generative AI and its use within Salesforce.",
+          "score": 101.1,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Salesforce in Claude Boasts Over 70 Skills as It Goes GA",
+          "url": "https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-17T13:40:34.000Z",
+          "summary": "Salesforce in Claude is now generally available and offers skills for sales, marketing, commerce, and revenue teams.",
+          "score": 99.9,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions",
           "url": "https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/",
           "source": "Salesforce Ben",
           "date": "2026-12-16T13:00:00.000Z",
           "summary": "Salesforce has announced a new and expanded marketing portfolio, bringing AI into every tool and feature.",
-          "score": 101.4,
+          "score": 77.6,
           "alsoCoveredBy": []
         },
         {
@@ -39,34 +57,16 @@
           "source": "MarTech",
           "date": "2026-12-16T15:09:49.000Z",
           "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI.",
-          "score": 98.3,
+          "score": 75.7,
           "alsoCoveredBy": []
         },
         {
-          "title": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
-          "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
-          "source": "Salesforce Newsroom",
-          "date": "2026-12-16T13:00:00.000Z",
-          "summary": "Salesforce unveils a new marketing portfolio, including new solutions like AEO discovery and AI customer research, giving marketers new ways to understand and influence buying decisions.",
-          "score": 67.4,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!",
-          "url": "https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-16T14:00:00.000Z",
-          "summary": "Spring ‘27 preview orgs are live, and it’s time for a preview party! This exciting time, when changes become available in preview orgs, is about to kick off.",
-          "score": 63.2,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Curative’s $24M AI Bill Raises Questions Over the Cost of Ditching Salesforce",
-          "url": "https://www.salesforceben.com/curatives-24m-ai-bill-raises-questions-over-the-cost-of-ditching-salesforce/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-16T12:28:54.000Z",
-          "summary": "The “SaaSpocalyse” has been one of the biggest talking points in the Salesforce ecosystem in 2026, with health insurer Curative emerging as a prominent example of a company supposedly ditching…",
-          "score": 62.2,
+          "title": "Salesforce Vs HubSpot for Small Business",
+          "url": "https://www.salesforce.com/blog/small-business/salesforce-vs-hubspot-crm-for-smb/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-17T14:00:00.000Z",
+          "summary": "Picking a CRM shouldn't take longer than closing your next deal — here's a plain look at Salesforce vs. HubSpot for small business.",
+          "score": 62.9,
           "alsoCoveredBy": []
         }
       ]
@@ -76,12 +76,12 @@
       "label": "CRM Platforms",
       "items": [
         {
-          "title": "Your CRM Is Moving as the Desktop Battle Heats Up. Is Your Data Ready?",
-          "url": "https://cxtoday.com/crm-vendors-take-customer-intelligence-into-the-ai-interface",
-          "source": "CX Today",
-          "date": "2026-12-15T09:01:00.000Z",
-          "summary": "Salesforce, Google Cloud, ZoomInfo and Zendesk show why CRM data quality, residency and AI assistants matter for CX, CX Today.",
-          "score": 36.3,
+          "title": "HubSpot updates: The self-updating CRM takes shape",
+          "url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
+          "source": "MarTech",
+          "date": "2026-12-17T13:43:00.000Z",
+          "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound.",
+          "score": 100.1,
           "alsoCoveredBy": []
         }
       ]
@@ -91,12 +91,12 @@
       "label": "Marketing Tech",
       "items": [
         {
-          "title": "Personalization vs. relevance: What marketers get wrong",
-          "url": "https://martech.org/personalization-vs-relevance-what-marketers-get-wrong/",
+          "title": "The latest AI-powered martech news and releases",
+          "url": "https://martech.org/the-latest-ai-powered-martech-news-and-releases/",
           "source": "MarTech",
-          "date": "2026-12-16T12:41:50.000Z",
-          "summary": "Personalization isn't enough anymore, it's time to think about relevance. We sit down with Alexi Hatch, CMO at Acoustic, to discuss the distinction.",
-          "score": 36.2,
+          "date": "2026-12-17T16:21:52.000Z",
+          "summary": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board.",
+          "score": 70.9,
           "alsoCoveredBy": []
         }
       ]
@@ -106,21 +106,21 @@
       "label": "Data Platforms",
       "items": [
         {
-          "title": "Snowflake Storage for Iceberg Tables: Open and Always Yours",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/iceberg-tables-snowflake-storage",
-          "source": "Snowflake Blog",
-          "date": "2026-12-15T08:00:00.000Z",
-          "summary": "Run open Apache Iceberg tables on Snowflake storage: no buckets to manage, governed access for any IRC engine and a covered path to your own storage.",
-          "score": 41.2,
-          "alsoCoveredBy": []
-        },
-        {
           "title": "Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
           "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae",
           "source": "Snowflake Blog",
           "date": "2026-12-16T08:00:00.000Z",
           "summary": "Snowflake and Core42 sign an MoU to explore a sovereign offering of Snowflake's AI Data Cloud for UAE government entities and regulated industries.",
-          "score": 35.8,
+          "score": 26.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Snowflake Storage for Iceberg Tables: Open and Always Yours",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/iceberg-tables-snowflake-storage",
+          "source": "Snowflake Blog",
+          "date": "2026-12-15T08:00:00.000Z",
+          "summary": "Run open Apache Iceberg tables on Snowflake storage: no buckets to manage, governed access for any IRC engine and a covered path to your own storage.",
+          "score": 26.8,
           "alsoCoveredBy": []
         }
       ]
@@ -130,54 +130,74 @@
       "label": "AI",
       "items": [
         {
+          "title": "Panzura opens enterprise file systems to AI agents with real-time security",
+          "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-17T16:05:28.000Z",
+          "summary": "Hybrid cloud file storage provider Panzura LLC today announced a new way for artificial intelligence agents to search corporate file systems that it says addresses a potential security loophole in…",
+          "score": 45.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Personal AI Agents Are Testing CX Security Readiness",
+          "url": "https://cxtoday.com/personal-ai-agents-are-testing-cx-security-readiness",
+          "source": "CX Today",
+          "date": "2026-12-17T12:01:00.000Z",
+          "summary": "Metrigy finds personal AI agents are already reaching CX channels, raising new risks around fraud, authorization, network load, and ownership.",
+          "score": 41.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-17T00:21:58.000Z",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’…",
+          "score": 41.8,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Business automation startup Solid raises $6M for autonomous AI agents",
+          "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-17T12:00:09.000Z",
+          "summary": "Business automation startup Solid, which builds autonomous artificial intelligence agents to run company operations from end to end, today announced that it has raised $6 million in new funding to…",
+          "score": 40.1,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Meet 365agents – AI Agents That See Your Screen and Answer Calls",
           "url": "https://cxtoday.com/test-meet-365agents-ai-agents-that-see-your-screen-and-answer-calls-365agents-cs-0266",
           "source": "CX Today",
           "date": "2026-12-16T16:48:13.000Z",
           "summary": "365agents’ AI agents see screens and answer calls in Mitel, Teams and Webex, helping buyers cut contact centre costs, CX Today reports.",
-          "score": 42.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
-          "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-15T21:06:12.000Z",
-          "summary": "Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion.",
-          "score": 38.3,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Auditing Live AI Agents: Logs, Escalations and Compliance Evidence",
-          "url": "https://cxtoday.com/auditing-live-ai-agents-logs-escalations-and-compliance-evidence",
-          "source": "CX Today",
-          "date": "2026-12-15T15:51:38.000Z",
-          "summary": "Why live AI agent audits matter for CX: CX Today shows how to log escalations, permissions, CRM actions and compliance evidence.",
-          "score": 35.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Adobe wants to make brand websites more accessible to personal AI agents. Here's why it matters",
-          "url": "https://diginomica.com/adobe-wants-make-brand-websites-more-accessible-personal-ai-agents-heres-why-it-matters",
-          "source": "Diginomica",
-          "date": "2026-12-16T14:00:02.000Z",
-          "summary": "Consumers are increasingly turning to personal AI agents to research products, compare brands, and make purchases. But are brands ready for this type of interaction?",
-          "score": 34.1,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-15T23:35:00.000Z",
-          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-          "score": 32.9,
+          "score": 33.1,
           "alsoCoveredBy": []
         }
       ]
     }
   ],
   "quickLinks": [
+    {
+      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "source": "Salesforce Newsroom"
+    },
+    {
+      "title": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
+      "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "source": "Salesforce Newsroom"
+    },
+    {
+      "title": "Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!",
+      "url": "https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/",
+      "source": "Salesforce Ben"
+    },
+    {
+      "title": "Curative’s $24M AI Bill Raises Questions Over the Cost of Ditching Salesforce",
+      "url": "https://www.salesforceben.com/curatives-24m-ai-bill-raises-questions-over-the-cost-of-ditching-salesforce/",
+      "source": "Salesforce Ben"
+    },
     {
       "title": "Salesforce Consultancy Developers Face Nearly 2x the Rework of In-House Teams",
       "url": "https://www.salesforceben.com/salesforce-consultancy-developers-face-nearly-2x-the-rework-of-in-house-teams/",
@@ -189,34 +209,14 @@
       "source": "CX Today"
     },
     {
-      "title": "Re-marketing Marketing Cloud - how Salesforce plans to breathe AI-enabled life into its Marketing play",
-      "url": "https://diginomica.com/re-marketing-marketing-cloud-how-salesforce-plans-breathe-ai-enabled-life-its-marketing-play",
-      "source": "Diginomica"
-    },
-    {
-      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
-      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
-      "source": "Salesforce Newsroom"
+      "title": "Salesforce Global Rollout Reality Check, From BYOC to Failover",
+      "url": "https://cxtoday.com/salesforce-global-rollout-reality-check-from-byoc-to-failover-cs-0262",
+      "source": "CX Today"
     },
     {
       "title": "How Do Salesforce’s Unified Testing APIs Work? Use Cases and Best Practices",
       "url": "https://www.salesforceben.com/how-do-salesforces-unified-testing-apis-work-use-cases-and-best-practices/",
       "source": "Salesforce Ben"
-    },
-    {
-      "title": "The Year Salesforce Went Headless: 2026’s Biggest Platform Innovations",
-      "url": "https://www.salesforce.com/blog/salesforce-platform-2026-product-recap/",
-      "source": "Salesforce Blog"
-    },
-    {
-      "title": "Agents at Work, at Home, and the Human Premium: Salesforce Leaders’ 2027 Predictions",
-      "url": "https://www.salesforce.com/news/stories/future-of-salesforce/",
-      "source": "Salesforce Newsroom"
-    },
-    {
-      "title": "Salesforce Named a Leader in the 2026 Gartner® Magic Quadrant™ for AI-Augmented Low-Code Application Platforms",
-      "url": "https://www.salesforce.com/blog/leader-2026-gartner-magic-quadrant-ai-augmented-low-code-application-platforms/",
-      "source": "Salesforce Blog"
     }
   ]
 }
