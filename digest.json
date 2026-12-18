@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-17T16:59:36.878Z",
+  "generatedAt": "2026-12-18T16:32:25.239Z",
   "stats": {
-    "considered": 2811,
-    "relevant": 89,
+    "considered": 1970,
+    "relevant": 87,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 627,
-    "minutes": 2.6125,
+    "words": 639,
+    "minutes": 2.6625,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "Salesforce Agentforce Specialist Certification Guide & Tips — Salesforce Ben",
+    "Claude Code Over Copilot: The Salesforce Developer’s New Preferred Tool — Salesforce Ben",
+    "Salesforce to Retire Salesforce Authenticator in 2027 — Salesforce Ben",
     "HubSpot updates: The self-updating CRM takes shape — MarTech",
-    "The latest AI-powered martech news and releases — MarTech",
-    "Panzura opens enterprise file systems to AI agents with real-time security — SiliconANGLE AI"
+    "The latest AI-powered martech news and releases — MarTech"
   ],
   "sections": [
     {
@@ -25,39 +25,30 @@
       "label": "Salesforce",
       "items": [
         {
+          "title": "Salesforce to Retire Salesforce Authenticator in 2027",
+          "url": "https://www.salesforceben.com/salesforce-to-retire-salesforce-authenticator-in-2027/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-18T15:08:25.000Z",
+          "summary": "Salesforce has announced that it will retire the Salesforce Authenticator mobile app in 2027 as the company changes its approach to security.",
+          "score": 93.1,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Salesforce Agentforce Specialist Certification Guide & Tips",
           "url": "https://www.salesforceben.com/salesforce-agentforce-specialist-certification-guide-tips/",
           "source": "Salesforce Ben",
           "date": "2026-12-17T15:17:56.000Z",
           "summary": "The Salesforce Agentforce Specialist certification is a deep-dive-style certification into generative AI and its use within Salesforce.",
-          "score": 101.1,
+          "score": 75.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "Salesforce in Claude Boasts Over 70 Skills as It Goes GA",
-          "url": "https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-17T13:40:34.000Z",
-          "summary": "Salesforce in Claude is now generally available and offers skills for sales, marketing, commerce, and revenue teams.",
-          "score": 99.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions",
-          "url": "https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-16T13:00:00.000Z",
-          "summary": "Salesforce has announced a new and expanded marketing portfolio, bringing AI into every tool and feature.",
-          "score": 77.6,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
-          "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/",
-          "source": "MarTech",
-          "date": "2026-12-16T15:09:49.000Z",
-          "summary": "Salesforce bundled in acquired AI agents and external chat tools, leaving ops teams to sort out data permissions, 2027 timelines, and ROI.",
-          "score": 75.7,
+          "title": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
+          "url": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-18T14:55:47.000Z",
+          "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place.",
+          "score": 47.6,
           "alsoCoveredBy": []
         },
         {
@@ -66,7 +57,16 @@
           "source": "Salesforce Blog",
           "date": "2026-12-17T14:00:00.000Z",
           "summary": "Picking a CRM shouldn't take longer than closing your next deal — here's a plain look at Salesforce vs. HubSpot for small business.",
-          "score": 62.9,
+          "score": 47,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+          "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+          "source": "Salesforce Newsroom",
+          "date": "2026-12-17T16:00:00.000Z",
+          "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
+          "score": 40.6,
           "alsoCoveredBy": []
         }
       ]
@@ -81,7 +81,16 @@
           "source": "MarTech",
           "date": "2026-12-17T13:43:00.000Z",
           "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound.",
-          "score": 100.1,
+          "score": 74.7,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
+          "source": "MS Dynamics 365 Blog",
+          "date": "2026-12-16T17:09:31.000Z",
+          "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting.",
+          "score": 30.1,
           "alsoCoveredBy": []
         }
       ]
@@ -96,7 +105,7 @@
           "source": "MarTech",
           "date": "2026-12-17T16:21:52.000Z",
           "summary": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board.",
-          "score": 70.9,
+          "score": 53.4,
           "alsoCoveredBy": []
         }
       ]
@@ -106,21 +115,12 @@
       "label": "Data Platforms",
       "items": [
         {
-          "title": "Snowflake and Core42 Explore Sovereign Data Solutions in the UAE",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae",
-          "source": "Snowflake Blog",
-          "date": "2026-12-16T08:00:00.000Z",
-          "summary": "Snowflake and Core42 sign an MoU to explore a sovereign offering of Snowflake's AI Data Cloud for UAE government entities and regulated industries.",
-          "score": 26.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Snowflake Storage for Iceberg Tables: Open and Always Yours",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/iceberg-tables-snowflake-storage",
-          "source": "Snowflake Blog",
-          "date": "2026-12-15T08:00:00.000Z",
-          "summary": "Run open Apache Iceberg tables on Snowflake storage: no buckets to manage, governed access for any IRC engine and a covered path to your own storage.",
-          "score": 26.8,
+          "title": "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs",
+          "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+          "source": "Databricks Blog",
+          "date": "2026-12-18T03:17:27.000Z",
+          "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
+          "score": 33.6,
           "alsoCoveredBy": []
         }
       ]
@@ -130,48 +130,48 @@
       "label": "AI",
       "items": [
         {
-          "title": "Panzura opens enterprise file systems to AI agents with real-time security",
-          "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+          "title": "Claude Code Over Copilot: The Salesforce Developer’s New Preferred Tool",
+          "url": "https://www.salesforceben.com/claude-code-over-copilot-the-salesforce-developers-new-preferred-tool/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-18T13:40:45.000Z",
+          "summary": "55.43% of AI users who responded to the SF Ben Developer Survey 2026 are using Claude Code for development, up from just over 17% in 2025.",
+          "score": 128.1,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "AI agent costs depend on the work they do and the way they do it",
+          "url": "https://martech.org/ai-agent-costs-depend-on-the-work-they-do-and-the-way-they-do-it/",
+          "source": "MarTech",
+          "date": "2026-12-18T13:36:00.000Z",
+          "summary": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget.",
+          "score": 65.1,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+          "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
           "source": "SiliconANGLE AI",
-          "date": "2026-12-17T16:05:28.000Z",
-          "summary": "Hybrid cloud file storage provider Panzura LLC today announced a new way for artificial intelligence agents to search corporate file systems that it says addresses a potential security loophole in…",
-          "score": 45.5,
+          "date": "2026-12-17T22:29:39.000Z",
+          "summary": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in…",
+          "score": 54.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "Personal AI Agents Are Testing CX Security Readiness",
-          "url": "https://cxtoday.com/personal-ai-agents-are-testing-cx-security-readiness",
-          "source": "CX Today",
-          "date": "2026-12-17T12:01:00.000Z",
-          "summary": "Metrigy finds personal AI agents are already reaching CX channels, raising new risks around fraud, authorization, network load, and ownership.",
-          "score": 41.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-17T00:21:58.000Z",
-          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’…",
-          "score": 41.8,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Business automation startup Solid raises $6M for autonomous AI agents",
-          "url": "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents/",
+          "title": "Anthropic’s Claude gets dictation support with Quick Write",
+          "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
           "source": "SiliconANGLE AI",
-          "date": "2026-12-17T12:00:09.000Z",
-          "summary": "Business automation startup Solid, which builds autonomous artificial intelligence agents to run company operations from end to end, today announced that it has raised $6 million in new funding to…",
-          "score": 40.1,
+          "date": "2026-12-18T02:18:16.000Z",
+          "summary": "Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type.",
+          "score": 46.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "Meet 365agents – AI Agents That See Your Screen and Answer Calls",
-          "url": "https://cxtoday.com/test-meet-365agents-ai-agents-that-see-your-screen-and-answer-calls-365agents-cs-0266",
+          "title": "Why Agentic CX Will Fail Without Customer Intelligence",
+          "url": "https://cxtoday.com/why-agentic-cx-will-fail-without-customer-intelligence-aws-cs-0185",
           "source": "CX Today",
-          "date": "2026-12-16T16:48:13.000Z",
-          "summary": "365agents’ AI agents see screens and answer calls in Mitel, Teams and Webex, helping buyers cut contact centre costs, CX Today reports.",
-          "score": 33.1,
+          "date": "2026-12-18T13:31:00.000Z",
+          "summary": "AWS says agentic CX will fail without current customer intelligence, as Raja Ghanta flags data, identity resolution and 360 views for live journeys.",
+          "score": 42.8,
           "alsoCoveredBy": []
         }
       ]
@@ -179,9 +179,24 @@
   ],
   "quickLinks": [
     {
-      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
-      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
-      "source": "Salesforce Newsroom"
+      "title": "Salesforce in Claude Boasts Over 70 Skills as It Goes GA",
+      "url": "https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/",
+      "source": "Salesforce Ben"
+    },
+    {
+      "title": "Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions",
+      "url": "https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/",
+      "source": "Salesforce Ben"
+    },
+    {
+      "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
+      "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/",
+      "source": "MarTech"
+    },
+    {
+      "title": "Panzura opens enterprise file systems to AI agents with real-time security",
+      "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+      "source": "SiliconANGLE AI"
     },
     {
       "title": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
@@ -189,34 +204,19 @@
       "source": "Salesforce Newsroom"
     },
     {
+      "title": "Nasuni's agentic AI year - a 45-day plan, a $50-a-month app and a $3-for-$1 target",
+      "url": "https://diginomica.com/nasunis-agentic-ai-year-45-day-plan-50-month-app-and-3-1-target",
+      "source": "Diginomica"
+    },
+    {
       "title": "Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!",
       "url": "https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/",
       "source": "Salesforce Ben"
     },
     {
-      "title": "Curative’s $24M AI Bill Raises Questions Over the Cost of Ditching Salesforce",
-      "url": "https://www.salesforceben.com/curatives-24m-ai-bill-raises-questions-over-the-cost-of-ditching-salesforce/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "Salesforce Consultancy Developers Face Nearly 2x the Rework of In-House Teams",
-      "url": "https://www.salesforceben.com/salesforce-consultancy-developers-face-nearly-2x-the-rework-of-in-house-teams/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "Can Salesforce’s Buying Spree Fix Marketing's AI ROI Problem?",
-      "url": "https://cxtoday.com/can-salesforces-buying-spree-fix-marketings-ai-roi-problem",
+      "title": "Personal AI Agents Are Testing CX Security Readiness",
+      "url": "https://cxtoday.com/personal-ai-agents-are-testing-cx-security-readiness",
       "source": "CX Today"
-    },
-    {
-      "title": "Salesforce Global Rollout Reality Check, From BYOC to Failover",
-      "url": "https://cxtoday.com/salesforce-global-rollout-reality-check-from-byoc-to-failover-cs-0262",
-      "source": "CX Today"
-    },
-    {
-      "title": "How Do Salesforce’s Unified Testing APIs Work? Use Cases and Best Practices",
-      "url": "https://www.salesforceben.com/how-do-salesforces-unified-testing-apis-work-use-cases-and-best-practices/",
-      "source": "Salesforce Ben"
     }
   ]
 }
