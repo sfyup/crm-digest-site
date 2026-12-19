@@ -1,6 +1,6 @@
 # CRM, Martech, Data & AI — Daily Digest
 
-*Friday, December 18, 2026 · 2–3 min read · 14 stories from 21 sources*
+*Saturday, December 19, 2026 · 2–3 min read · 14 stories from 21 sources*
 
 ## The 60-second version
 
@@ -37,10 +37,6 @@ How Salesforce’s Global Field Readiness team replaced training portals with de
 The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound.
 <sub>MarTech · Dec 17</sub>
 
-**[The Expense Agent in Dynamics 365 Business Central is now generally available](https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/)**
-The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting.
-<sub>MS Dynamics 365 Blog · Dec 16</sub>
-
 ## Marketing Tech
 
 **[The latest AI-powered martech news and releases](https://martech.org/the-latest-ai-powered-martech-news-and-releases/)**
@@ -52,6 +48,10 @@ Is AI's killer app an off switch? Adobe is the latest company to add one to its 
 **[The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs](https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms)**
 Intelligence is eating software. Every day, we see developers migrate hard-coded...
 <sub>Databricks Blog · Dec 18</sub>
+
+**[Ericsson and Snowflake: Unlock the Value of Telecom Data](https://www.snowflake.com/content/snowflake-site/global/en/blog/ericsson-snowflake-telecom-data)**
+See how Ericsson Telco DataOps Platform and Snowflake turn fragmented telecom data into governed data products for analytics, AI and autonomous networks.
+<sub>Snowflake Blog · Dec 17</sub>
 
 ## AI
 
@@ -78,14 +78,14 @@ AWS says agentic CX will fail without current customer intelligence, as Raja Gha
 ## Also worth a click
 
 - [Salesforce in Claude Boasts Over 70 Skills as It Goes GA](https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/) — *Salesforce Ben*
-- [Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions](https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/) — *Salesforce Ben*
-- [Salesforce stitches AI tools into Marketing Cloud. Now what?](https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/) — *MarTech*
-- [Panzura opens enterprise file systems to AI agents with real-time security](https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/) — *SiliconANGLE AI*
-- [Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI](https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/) — *Salesforce Newsroom*
+- [Foundation Friday: Google, OpenAI and Meta release new AI models](https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/) — *SiliconANGLE AI*
 - [Nasuni's agentic AI year - a 45-day plan, a $50-a-month app and a $3-for-$1 target](https://diginomica.com/nasunis-agentic-ai-year-45-day-plan-50-month-app-and-3-1-target) — *Diginomica*
-- [Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!](https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/) — *Salesforce Ben*
-- [Personal AI Agents Are Testing CX Security Readiness](https://cxtoday.com/personal-ai-agents-are-testing-cx-security-readiness) — *CX Today*
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — *Google AI Blog*
+- [Panzura opens enterprise file systems to AI agents with real-time security](https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/) — *SiliconANGLE AI*
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — *TechCrunch AI*
+- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — *OpenAI News*
+- [Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/) — *AWS Machine Learning*
 
 ---
 
-<sub>Every headline links to its original source. 1970 items scanned from 21/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>
+<sub>Every headline links to its original source. 1976 items scanned from 21/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>

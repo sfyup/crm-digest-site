@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T16:32:25.239Z",
+  "generatedAt": "2026-12-19T15:38:39.649Z",
   "stats": {
-    "considered": 1970,
-    "relevant": 87,
+    "considered": 1976,
+    "relevant": 73,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
@@ -30,7 +30,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-18T15:08:25.000Z",
           "summary": "Salesforce has announced that it will retire the Salesforce Authenticator mobile app in 2027 as the company changes its approach to security.",
-          "score": 93.1,
+          "score": 70.4,
           "alsoCoveredBy": []
         },
         {
@@ -39,7 +39,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-17T15:17:56.000Z",
           "summary": "The Salesforce Agentforce Specialist certification is a deep-dive-style certification into generative AI and its use within Salesforce.",
-          "score": 75.8,
+          "score": 51.1,
           "alsoCoveredBy": []
         },
         {
@@ -48,7 +48,7 @@
           "source": "Salesforce Blog",
           "date": "2026-12-18T14:55:47.000Z",
           "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place.",
-          "score": 47.6,
+          "score": 35.9,
           "alsoCoveredBy": []
         },
         {
@@ -57,7 +57,7 @@
           "source": "Salesforce Blog",
           "date": "2026-12-17T14:00:00.000Z",
           "summary": "Picking a CRM shouldn't take longer than closing your next deal — here's a plain look at Salesforce vs. HubSpot for small business.",
-          "score": 47,
+          "score": 31.3,
           "alsoCoveredBy": []
         },
         {
@@ -66,7 +66,7 @@
           "source": "Salesforce Newsroom",
           "date": "2026-12-17T16:00:00.000Z",
           "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
-          "score": 40.6,
+          "score": 27.5,
           "alsoCoveredBy": []
         }
       ]
@@ -81,16 +81,7 @@
           "source": "MarTech",
           "date": "2026-12-17T13:43:00.000Z",
           "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound.",
-          "score": 74.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "The Expense Agent in Dynamics 365 Business Central is now generally available",
-          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2026/12/16/business-central-expense-agent/",
-          "source": "MS Dynamics 365 Blog",
-          "date": "2026-12-16T17:09:31.000Z",
-          "summary": "The Expense Agent in Microsoft Dynamics 365 Business Central is now generally available, bringing AI-powered automation to expense reporting.",
-          "score": 30.1,
+          "score": 49.7,
           "alsoCoveredBy": []
         }
       ]
@@ -105,7 +96,7 @@
           "source": "MarTech",
           "date": "2026-12-17T16:21:52.000Z",
           "summary": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board.",
-          "score": 53.4,
+          "score": 36.2,
           "alsoCoveredBy": []
         }
       ]
@@ -120,7 +111,16 @@
           "source": "Databricks Blog",
           "date": "2026-12-18T03:17:27.000Z",
           "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
-          "score": 33.6,
+          "score": 24.2,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Ericsson and Snowflake: Unlock the Value of Telecom Data",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ericsson-snowflake-telecom-data",
+          "source": "Snowflake Blog",
+          "date": "2026-12-17T17:00:00.000Z",
+          "summary": "See how Ericsson Telco DataOps Platform and Snowflake turn fragmented telecom data into governed data products for analytics, AI and autonomous networks.",
+          "score": 17.5,
           "alsoCoveredBy": []
         }
       ]
@@ -135,7 +135,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-18T13:40:45.000Z",
           "summary": "55.43% of AI users who responded to the SF Ben Developer Survey 2026 are using Claude Code for development, up from just over 17% in 2025.",
-          "score": 128.1,
+          "score": 96.3,
           "alsoCoveredBy": []
         },
         {
@@ -144,7 +144,7 @@
           "source": "MarTech",
           "date": "2026-12-18T13:36:00.000Z",
           "summary": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget.",
-          "score": 65.1,
+          "score": 49,
           "alsoCoveredBy": []
         },
         {
@@ -153,7 +153,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-17T22:29:39.000Z",
           "summary": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in…",
-          "score": 54.8,
+          "score": 38.6,
           "alsoCoveredBy": []
         },
         {
@@ -162,7 +162,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-18T02:18:16.000Z",
           "summary": "Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type.",
-          "score": 46.8,
+          "score": 33.5,
           "alsoCoveredBy": []
         },
         {
@@ -171,7 +171,7 @@
           "source": "CX Today",
           "date": "2026-12-18T13:31:00.000Z",
           "summary": "AWS says agentic CX will fail without current customer intelligence, as Raja Ghanta flags data, identity resolution and 360 views for live journeys.",
-          "score": 42.8,
+          "score": 32.2,
           "alsoCoveredBy": []
         }
       ]
@@ -184,24 +184,9 @@
       "source": "Salesforce Ben"
     },
     {
-      "title": "Salesforce Announces New Marketing Cloud Portfolio With Tools from Acquisitions",
-      "url": "https://www.salesforceben.com/salesforce-announces-new-marketing-cloud-portfolio-with-tools-from-acquisitions/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "Salesforce stitches AI tools into Marketing Cloud. Now what?",
-      "url": "https://martech.org/salesforce-stitches-ai-tools-into-marketing-cloud-now-what/",
-      "source": "MarTech"
-    },
-    {
-      "title": "Panzura opens enterprise file systems to AI agents with real-time security",
-      "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+      "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+      "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
       "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Salesforce Expands Marketing Cloud to Help CMOs Win with Humans and AI",
-      "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
-      "source": "Salesforce Newsroom"
     },
     {
       "title": "Nasuni's agentic AI year - a 45-day plan, a $50-a-month app and a $3-for-$1 target",
@@ -209,14 +194,29 @@
       "source": "Diginomica"
     },
     {
-      "title": "Salesforce Spring ’27 Treasure Hunt: Preview Orgs Are Live!",
-      "url": "https://www.salesforceben.com/salesforce-spring-27-treasure-hunt-preview-orgs-are-live/",
-      "source": "Salesforce Ben"
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog"
     },
     {
-      "title": "Personal AI Agents Are Testing CX Security Readiness",
-      "url": "https://cxtoday.com/personal-ai-agents-are-testing-cx-security-readiness",
-      "source": "CX Today"
+      "title": "Panzura opens enterprise file systems to AI agents with real-time security",
+      "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
+      "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning"
     }
   ]
 }
