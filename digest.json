@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-19T15:38:39.649Z",
+  "generatedAt": "2026-12-20T15:54:08.746Z",
   "stats": {
     "considered": 1976,
-    "relevant": 73,
+    "relevant": 54,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 639,
-    "minutes": 2.6625,
+    "words": 644,
+    "minutes": 2.683333333333333,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
     "Claude Code Over Copilot: The Salesforce Developer’s New Preferred Tool — Salesforce Ben",
     "Salesforce to Retire Salesforce Authenticator in 2027 — Salesforce Ben",
-    "HubSpot updates: The self-updating CRM takes shape — MarTech",
-    "The latest AI-powered martech news and releases — MarTech"
+    "The latest AI-powered martech news and releases — MarTech",
+    "The Databricks Decisions API is now generally available: 28x faster and 10x cheaper than frontier LLMs — Databricks Blog"
   ],
   "sections": [
     {
@@ -30,16 +30,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-18T15:08:25.000Z",
           "summary": "Salesforce has announced that it will retire the Salesforce Authenticator mobile app in 2027 as the company changes its approach to security.",
-          "score": 70.4,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Agentforce Specialist Certification Guide & Tips",
-          "url": "https://www.salesforceben.com/salesforce-agentforce-specialist-certification-guide-tips/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-17T15:17:56.000Z",
-          "summary": "The Salesforce Agentforce Specialist certification is a deep-dive-style certification into generative AI and its use within Salesforce.",
-          "score": 51.1,
+          "score": 46.5,
           "alsoCoveredBy": []
         },
         {
@@ -48,16 +39,7 @@
           "source": "Salesforce Blog",
           "date": "2026-12-18T14:55:47.000Z",
           "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place.",
-          "score": 35.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Vs HubSpot for Small Business",
-          "url": "https://www.salesforce.com/blog/small-business/salesforce-vs-hubspot-crm-for-smb/",
-          "source": "Salesforce Blog",
-          "date": "2026-12-17T14:00:00.000Z",
-          "summary": "Picking a CRM shouldn't take longer than closing your next deal — here's a plain look at Salesforce vs. HubSpot for small business.",
-          "score": 31.3,
+          "score": 23.7,
           "alsoCoveredBy": []
         },
         {
@@ -66,22 +48,25 @@
           "source": "Salesforce Newsroom",
           "date": "2026-12-17T16:00:00.000Z",
           "summary": "How Salesforce’s Global Field Readiness team replaced training portals with deal-specific agentic micro-learning in Slack—turning a quarter-long rollout into a 36-hour sprint.",
-          "score": 27.5,
+          "score": 13.7,
           "alsoCoveredBy": []
-        }
-      ]
-    },
-    {
-      "key": "crm",
-      "label": "CRM Platforms",
-      "items": [
+        },
         {
-          "title": "HubSpot updates: The self-updating CRM takes shape",
-          "url": "https://martech.org/hubspot-updates-the-self-updating-crm-takes-shape/",
-          "source": "MarTech",
-          "date": "2026-12-17T13:43:00.000Z",
-          "summary": "The latest HubSpot updates are bringing to life the self-updating CRM HubSpot pitched at Unbound.",
-          "score": 49.7,
+          "title": "Investigating After a Salesforce Connected App or External Client App Suspension",
+          "url": "https://www.salesforce.com/blog/investigating-after-a-salesforce-connected-app-or-external-client-app-suspension/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-17T22:31:30.000Z",
+          "summary": "If a third-party app you have integrated with your Salesforce instance has been suspended, you may have questions about what happened and whether you need to take further action.",
+          "score": 10.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "The Magic Middle: Why Salesforce Supports Public Middle Schools",
+          "url": "https://www.salesforce.com/blog/employee-volunteer-programs-education-grants/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-17T20:56:41.000Z",
+          "summary": "Middle school is an unpredictable yet pivotal adventure — and that’s exactly why Salesforce invests in it.",
+          "score": 10,
           "alsoCoveredBy": []
         }
       ]
@@ -96,7 +81,7 @@
           "source": "MarTech",
           "date": "2026-12-17T16:21:52.000Z",
           "summary": "Is AI's killer app an off switch? Adobe is the latest company to add one to its offerings. Now we need OpenAI and Anthropic on board.",
-          "score": 36.2,
+          "score": 18.2,
           "alsoCoveredBy": []
         }
       ]
@@ -111,7 +96,16 @@
           "source": "Databricks Blog",
           "date": "2026-12-18T03:17:27.000Z",
           "summary": "Intelligence is eating software. Every day, we see developers migrate hard-coded...",
-          "score": 24.2,
+          "score": 14.4,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Accelerating Full-Text Search in the Lakehouse with Search Optimization",
+          "url": "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
+          "source": "Databricks Blog",
+          "date": "2026-12-18T05:30:30.000Z",
+          "summary": "We're excited to announce the general availability of Search Optimization. It speeds...",
+          "score": 9.4,
           "alsoCoveredBy": []
         },
         {
@@ -120,7 +114,7 @@
           "source": "Snowflake Blog",
           "date": "2026-12-17T17:00:00.000Z",
           "summary": "See how Ericsson Telco DataOps Platform and Snowflake turn fragmented telecom data into governed data products for analytics, AI and autonomous networks.",
-          "score": 17.5,
+          "score": 8.9,
           "alsoCoveredBy": []
         }
       ]
@@ -135,7 +129,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-18T13:40:45.000Z",
           "summary": "55.43% of AI users who responded to the SF Ben Developer Survey 2026 are using Claude Code for development, up from just over 17% in 2025.",
-          "score": 96.3,
+          "score": 62.9,
           "alsoCoveredBy": []
         },
         {
@@ -144,7 +138,16 @@
           "source": "MarTech",
           "date": "2026-12-18T13:36:00.000Z",
           "summary": "The pressure to justify AI agent spend is real, and compute costs add up fast. Here is a practical framework to forecast and govern your budget.",
-          "score": 49,
+          "score": 32,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-19T20:05:57.000Z",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "score": 22.7,
           "alsoCoveredBy": []
         },
         {
@@ -153,16 +156,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-17T22:29:39.000Z",
           "summary": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in…",
-          "score": 38.6,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Anthropic’s Claude gets dictation support with Quick Write",
-          "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-18T02:18:16.000Z",
-          "summary": "Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type.",
-          "score": 33.5,
+          "score": 21.5,
           "alsoCoveredBy": []
         },
         {
@@ -171,7 +165,7 @@
           "source": "CX Today",
           "date": "2026-12-18T13:31:00.000Z",
           "summary": "AWS says agentic CX will fail without current customer intelligence, as Raja Ghanta flags data, identity resolution and 360 views for live journeys.",
-          "score": 32.2,
+          "score": 21,
           "alsoCoveredBy": []
         }
       ]
@@ -179,14 +173,19 @@
   ],
   "quickLinks": [
     {
-      "title": "Salesforce in Claude Boasts Over 70 Skills as It Goes GA",
-      "url": "https://www.salesforceben.com/salesforce-in-claude-boasts-over-70-skills-as-it-goes-ga/",
-      "source": "Salesforce Ben"
+      "title": "Anthropic’s Claude gets dictation support with Quick Write",
+      "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
+      "source": "SiliconANGLE AI"
     },
     {
       "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
       "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
       "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI"
     },
     {
       "title": "Nasuni's agentic AI year - a 45-day plan, a $50-a-month app and a $3-for-$1 target",
@@ -199,14 +198,9 @@
       "source": "Google AI Blog"
     },
     {
-      "title": "Panzura opens enterprise file systems to AI agents with real-time security",
-      "url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI"
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -214,9 +208,9 @@
       "source": "OpenAI News"
     },
     {
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "source": "AWS Machine Learning"
+      "title": "Context, coherence, and the role of software in 2027 and beyond",
+      "url": "https://diginomica.com/context-coherence-and-role-software-2027-and-beyond",
+      "source": "Diginomica"
     }
   ]
 }
