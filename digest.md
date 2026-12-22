@@ -1,40 +1,56 @@
 # CRM, Martech, Data & AI — Daily Digest
 
-*Monday, December 21, 2026 · 2–3 min read · 11 stories from 20 sources*
+*Tuesday, December 22, 2026 · 2–3 min read · 14 stories from 21 sources*
 
 ## The 60-second version
 
+- Top Salesforce Spring ’27 Features for Service Cloud — Salesforce Ben +1
 - OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence — TechCrunch AI
-- Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift — AWS Machine Learning
-- Why it’s time for a customer bill of rights — MarTech
-- OpenAI wants partners for GPT-Ada, a powerful unreleased AI model — TechCrunch AI
+- AI agents for CRM: What they do and how to use them — HubSpot Marketing Blog
+- Why AI is making your GA4 traffic reports look wrong — MarTech
+
+## Salesforce
+
+**[Top Salesforce Spring ’27 Features for Service Cloud](https://www.salesforceben.com/top-salesforce-spring-27-features-for-service-cloud/)**
+If your service reps spend most of their day juggling calls, messages, and Knowledge, this release is for you.
+<sub>Salesforce Ben · Dec 22 — also: [Salesforce Ben](https://www.salesforceben.com/top-salesforce-spring-27-features-for-sales/)</sub>
+
+**[Salesforce Spring ’27 Confirms the End of Agentforce Cloud Branding](https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/)**
+Salesforce’s Spring ‘27 release notes have confirmed that several of its core products have reverted to their original Cloud names, rowing back on the Agentforce branding that the company pushed…
+<sub>Salesforce Ben · Dec 22</sub>
+
+**[Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy](https://cxtoday.com/salesforce-expands-ai-push-as-databricks-sharpens-cdp-strategy)**
+Salesforce deepens AI in Marketing Cloud and Claude, while Databricks sharpens CustomerLake CDP strategy in CX Today’s CRM and CDP update.
+<sub>CX Today · Dec 22</sub>
+
+**[Salesforce Retires Trailhead GO: Is the Mobile App Era Over?](https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/)**
+Salesforce has recently announced that Trailhead GO, its mobile app for learning Salesforce, will be retired early next year.
+<sub>Salesforce Ben · Dec 22</sub>
+
+## CRM Platforms
+
+**[AI agents for CRM: What they do and how to use them](https://blog.hubspot.com/marketing/ai-agents-for-crm)**
+According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment.
+<sub>HubSpot Marketing Blog · Dec 22</sub>
+
+**[Real-Time Versus Batch Customer Data: Where Speed Matters](https://cxtoday.com/real-time-versus-batch-customer-data-where-speed-matters)**
+Why CX buyers should balance real-time and batch customer data for CRM, CDP and service systems, with Salesforce and Dr Martens examples.
+<sub>CX Today · Dec 22</sub>
+
+**[Chat-Based CRMs Are Here and the Conversation Is Easy](https://www.salesforce.com/blog/small-business/chat-based-crms-for-small-teams/)**
+Your best customer details already live in your conversations. Here's how to put them to work.
+<sub>Salesforce Blog · Dec 22</sub>
 
 ## Marketing Tech
 
-**[Why it’s time for a customer bill of rights](https://martech.org/why-its-time-for-a-customer-bill-of-rights/)**
-Five proposed customer rights offer a framework for holding companies accountable for their promises and measuring customer centricity.
-<sub>MarTech · Dec 21</sub>
-
-**[Stop automating work you should be eliminating](https://martech.org/stop-automating-work-you-should-be-eliminating/)**
-Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value.
-<sub>MarTech · Dec 21</sub>
+**[Why AI is making your GA4 traffic reports look wrong](https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/)**
+Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition.
+<sub>MarTech · Dec 22</sub>
 
 ## Data Platforms
 
 **[Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift](https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/)**
 To defend every financial transaction during an audit, businesses must link documents that share no common identifier.
-<sub>AWS Machine Learning · Dec 21</sub>
-
-**[MCP Gateway: Connect Once, Use Everywhere | Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/mcp-gateway-governed-tools-snowflake-ai)**
-Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing.
-<sub>Snowflake Blog · Dec 21</sub>
-
-**[Multi-AI on Databricks: the 2026 models and how to choose](https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose)**
-Multi-AI means using the best model for each job, regardless of which provider builds...
-<sub>Databricks Blog · Dec 21</sub>
-
-**[Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)**
-SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.
 <sub>AWS Machine Learning · Dec 21</sub>
 
 ## AI
@@ -43,33 +59,33 @@ SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and l
 OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become…
 <sub>TechCrunch AI · Dec 21</sub>
 
-**[OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)**
-OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.
-<sub>TechCrunch AI · Dec 21</sub>
+**[Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/)**
+Artificial intelligence model developer Anthropic PBC today released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its high-end and midsized large language models.
+<sub>SiliconANGLE AI · Dec 21</sub>
 
-**[Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)**
-Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
-<sub>TechCrunch AI · Dec 21</sub>
+**[AI Agents Are at the Door. Which Ones Will Brands Let In?](https://cxtoday.com/ai-agents-are-at-the-door-which-ones-will-brands-let-in)**
+Personal AI agents are shopping and calling for customers. See how Adobe, Amazon, Google, and Pickle are shaping which ones brands let in.
+<sub>CX Today · Dec 22</sub>
 
-**[What the history of Lisp can teach us about the future of agentic AI](https://diginomica.com/what-history-lisp-can-teach-us-about-future-agentic-ai)**
-Franz CEO Jans Aasman reflects on four decades of symbolic AI, the evolution of knowledge engineering, and how combining older approaches with LLMs could change the economics, reliability and…
-<sub>Diginomica · Dec 21</sub>
+**[OpenAI’s latest GPT-Ada model makes chip design, physics advances](https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/)**
+OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots.
+<sub>SiliconANGLE AI · Dec 21</sub>
 
-**[How to prepare your stack before deploying agentic AI](https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/)**
-Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns.
-<sub>MarTech · Dec 21</sub>
+**[Micro1 acquires AI agent startup OpenHands for $100M+](https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/)**
+Artificial intelligence training data provider micro1 Inc. today announced that it has agreed to buy OpenHands Inc. for over $100 million.
+<sub>SiliconANGLE AI · Dec 21</sub>
 
 ## Also worth a click
 
-- [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) — *TechCrunch AI*
-- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/) — *AWS Machine Learning*
-- [Introducing OpenAI Voyager](https://openai.com/index/voyager) — *OpenAI News*
-- [Cyber security LLM training and long-context inference at TrendAI](https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/) — *AWS Machine Learning*
-- [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/) — *TechCrunch AI*
-- [Production ML for the agentic era: 2026 in review](https://www.databricks.com/blog/production-ml-agentic-era-2026-review) — *Databricks Blog*
-- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — *OpenAI News*
-- [OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) — *TechCrunch AI*
+- [10 New Salesforce Flow Features in Spring ’27](https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/) — *Salesforce Ben*
+- [Top 15 Salesforce Spring ’27 Features for Admins](https://www.salesforceben.com/top-15-salesforce-spring-27-features-for-admins/) — *Salesforce Ben*
+- [Why Does Salesforce Keep Disabling Third-Party Integrations?](https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/) — *Salesforce Ben*
+- [The Salesforce Professional’s Guide to MCP Apps](https://www.salesforceben.com/the-salesforce-professionals-guide-to-mcp-apps/) — *Salesforce Ben*
+- [More Agents, Better Results? What Makes AI Agent Teams Effective](https://www.salesforce.com/blog/agent-swarm/) — *Salesforce Blog*
+- [The AI Governance Checklist for CX Vendor Selection](https://cxtoday.com/the-ai-governance-checklist-for-cx-vendor-selection) — *CX Today*
+- [Salesforce Developers Now Rank AI Above Layoffs as Their Top Career Risk](https://www.salesforceben.com/salesforce-developers-now-rank-ai-above-layoffs-as-their-top-career-risk/) — *Salesforce Ben*
+- [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) — *TechCrunch AI*
 
 ---
 
-<sub>Every headline links to its original source. 1969 items scanned from 20/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>
+<sub>Every headline links to its original source. 1983 items scanned from 21/24 feeds in the last 72h. Summaries: source excerpts (no model).</sub>

@@ -1,45 +1,116 @@
 {
-  "generatedAt": "2026-12-21T19:59:26.903Z",
+  "generatedAt": "2026-12-22T17:46:09.638Z",
   "stats": {
-    "considered": 1969,
-    "relevant": 31,
-    "featured": 11,
+    "considered": 1983,
+    "relevant": 61,
+    "featured": 14,
     "quickLinks": 8,
-    "sourcesOk": 20,
+    "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 528,
-    "minutes": 2.2,
+    "words": 657,
+    "minutes": 2.7375,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
+    "Top Salesforce Spring ’27 Features for Service Cloud — Salesforce Ben +1",
     "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence — TechCrunch AI",
-    "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift — AWS Machine Learning",
-    "Why it’s time for a customer bill of rights — MarTech",
-    "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model — TechCrunch AI"
+    "AI agents for CRM: What they do and how to use them — HubSpot Marketing Blog",
+    "Why AI is making your GA4 traffic reports look wrong — MarTech"
   ],
   "sections": [
+    {
+      "key": "salesforce",
+      "label": "Salesforce",
+      "items": [
+        {
+          "title": "Top Salesforce Spring ’27 Features for Service Cloud",
+          "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-service-cloud/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-22T13:53:19.000Z",
+          "summary": "If your service reps spend most of their day juggling calls, messages, and Knowledge, this release is for you.",
+          "score": 129.5,
+          "alsoCoveredBy": [
+            {
+              "source": "Salesforce Ben",
+              "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-sales/"
+            }
+          ]
+        },
+        {
+          "title": "Salesforce Spring ’27 Confirms the End of Agentforce Cloud Branding",
+          "url": "https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-22T11:48:04.000Z",
+          "summary": "Salesforce’s Spring ‘27 release notes have confirmed that several of its core products have reverted to their original Cloud names, rowing back on the Agentforce branding that the company pushed…",
+          "score": 119.6,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy",
+          "url": "https://cxtoday.com/salesforce-expands-ai-push-as-databricks-sharpens-cdp-strategy",
+          "source": "CX Today",
+          "date": "2026-12-22T11:10:44.000Z",
+          "summary": "Salesforce deepens AI in Marketing Cloud and Claude, while Databricks sharpens CustomerLake CDP strategy in CX Today’s CRM and CDP update.",
+          "score": 106.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Salesforce Retires Trailhead GO: Is the Mobile App Era Over?",
+          "url": "https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-22T11:31:28.000Z",
+          "summary": "Salesforce has recently announced that Trailhead GO, its mobile app for learning Salesforce, will be retired early next year.",
+          "score": 96.8,
+          "alsoCoveredBy": []
+        }
+      ]
+    },
+    {
+      "key": "crm",
+      "label": "CRM Platforms",
+      "items": [
+        {
+          "title": "AI agents for CRM: What they do and how to use them",
+          "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+          "source": "HubSpot Marketing Blog",
+          "date": "2026-12-22T13:30:01.000Z",
+          "summary": "According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment.",
+          "score": 38,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Real-Time Versus Batch Customer Data: Where Speed Matters",
+          "url": "https://cxtoday.com/real-time-versus-batch-customer-data-where-speed-matters",
+          "source": "CX Today",
+          "date": "2026-12-22T16:29:06.000Z",
+          "summary": "Why CX buyers should balance real-time and batch customer data for CRM, CDP and service systems, with Salesforce and Dr Martens examples.",
+          "score": 26.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Chat-Based CRMs Are Here and the Conversation Is Easy",
+          "url": "https://www.salesforce.com/blog/small-business/chat-based-crms-for-small-teams/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-22T14:00:00.000Z",
+          "summary": "Your best customer details already live in your conversations. Here's how to put them to work.",
+          "score": 22.2,
+          "alsoCoveredBy": []
+        }
+      ]
+    },
     {
       "key": "martech",
       "label": "Marketing Tech",
       "items": [
         {
-          "title": "Why it’s time for a customer bill of rights",
-          "url": "https://martech.org/why-its-time-for-a-customer-bill-of-rights/",
+          "title": "Why AI is making your GA4 traffic reports look wrong",
+          "url": "https://martech.org/why-ai-is-making-your-ga4-traffic-reports-look-wrong/",
           "source": "MarTech",
-          "date": "2026-12-21T13:33:00.000Z",
-          "summary": "Five proposed customer rights offer a framework for holding companies accountable for their promises and measuring customer centricity.",
-          "score": 17,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Stop automating work you should be eliminating",
-          "url": "https://martech.org/stop-automating-work-you-should-be-eliminating/",
-          "source": "MarTech",
-          "date": "2026-12-21T13:03:00.000Z",
-          "summary": "Cheap, accessible AI tools make it tempting to automate trivial tasks and even invent new ones that deliver little business value.",
-          "score": 16.9,
+          "date": "2026-12-22T13:38:00.000Z",
+          "summary": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition.",
+          "score": 26.8,
           "alsoCoveredBy": []
         }
       ]
@@ -54,34 +125,7 @@
           "source": "AWS Machine Learning",
           "date": "2026-12-21T19:00:09.000Z",
           "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier.",
-          "score": 21.4,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "MCP Gateway: Connect Once, Use Everywhere | Snowflake",
-          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/mcp-gateway-governed-tools-snowflake-ai",
-          "source": "Snowflake Blog",
-          "date": "2026-12-21T08:00:00.000Z",
-          "summary": "Cortex AI Gateway brings governed MCP tools to CoCo, CoWork, Cortex Agents and Automations. Connect once, use everywhere with RBAC and tracing.",
-          "score": 21,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Multi-AI on Databricks: the 2026 models and how to choose",
-          "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-          "source": "Databricks Blog",
-          "date": "2026-12-21T17:25:00.000Z",
-          "summary": "Multi-AI means using the best model for each job, regardless of which provider builds...",
-          "score": 16.3,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-          "source": "AWS Machine Learning",
-          "date": "2026-12-21T19:48:44.000Z",
-          "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle.",
-          "score": 14.4,
+          "score": 16.5,
           "alsoCoveredBy": []
         }
       ]
@@ -96,43 +140,43 @@
           "source": "TechCrunch AI",
           "date": "2026-12-21T16:42:11.000Z",
           "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become…",
-          "score": 57.4,
+          "score": 43.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-21T18:05:35.000Z",
-          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-          "score": 45.3,
+          "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+          "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-21T22:30:03.000Z",
+          "summary": "Artificial intelligence model developer Anthropic PBC today released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its high-end and midsized large language models.",
+          "score": 43.2,
           "alsoCoveredBy": []
         },
         {
-          "title": "Earendil releases Pi Roam, an open source agentic operating system",
-          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-21T17:00:00.000Z",
-          "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-          "score": 41.6,
+          "title": "AI Agents Are at the Door. Which Ones Will Brands Let In?",
+          "url": "https://cxtoday.com/ai-agents-are-at-the-door-which-ones-will-brands-let-in",
+          "source": "CX Today",
+          "date": "2026-12-22T15:01:00.000Z",
+          "summary": "Personal AI agents are shopping and calling for customers. See how Adobe, Amazon, Google, and Pickle are shaping which ones brands let in.",
+          "score": 42.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "What the history of Lisp can teach us about the future of agentic AI",
-          "url": "https://diginomica.com/what-history-lisp-can-teach-us-about-future-agentic-ai",
-          "source": "Diginomica",
-          "date": "2026-12-21T09:40:02.000Z",
-          "summary": "Franz CEO Jans Aasman reflects on four decades of symbolic AI, the evolution of knowledge engineering, and how combining older approaches with LLMs could change the economics, reliability and…",
-          "score": 38.3,
+          "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+          "url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-21T21:25:46.000Z",
+          "summary": "OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots.",
+          "score": 39.7,
           "alsoCoveredBy": []
         },
         {
-          "title": "How to prepare your stack before deploying agentic AI",
-          "url": "https://martech.org/how-to-prepare-your-stack-before-deploying-agentic-ai/",
-          "source": "MarTech",
-          "date": "2026-12-21T13:47:00.000Z",
-          "summary": "Autonomous marketing agents require unified customer data, codified brand rules, and tiered human approvals before executing cross-system campaigns.",
-          "score": 37.6,
+          "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-21T23:42:18.000Z",
+          "summary": "Artificial intelligence training data provider micro1 Inc. today announced that it has agreed to buy OpenHands Inc. for over $100 million.",
+          "score": 38.7,
           "alsoCoveredBy": []
         }
       ]
@@ -140,43 +184,43 @@
   ],
   "quickLinks": [
     {
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "source": "TechCrunch AI"
+      "title": "10 New Salesforce Flow Features in Spring ’27",
+      "url": "https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "source": "AWS Machine Learning"
+      "title": "Top 15 Salesforce Spring ’27 Features for Admins",
+      "url": "https://www.salesforceben.com/top-15-salesforce-spring-27-features-for-admins/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI News"
+      "title": "Why Does Salesforce Keep Disabling Third-Party Integrations?",
+      "url": "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-      "source": "AWS Machine Learning"
+      "title": "The Salesforce Professional’s Guide to MCP Apps",
+      "url": "https://www.salesforceben.com/the-salesforce-professionals-guide-to-mcp-apps/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI"
+      "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+      "url": "https://www.salesforce.com/blog/agent-swarm/",
+      "source": "Salesforce Blog"
     },
     {
-      "title": "Production ML for the agentic era: 2026 in review",
-      "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
-      "source": "Databricks Blog"
+      "title": "The AI Governance Checklist for CX Vendor Selection",
+      "url": "https://cxtoday.com/the-ai-governance-checklist-for-cx-vendor-selection",
+      "source": "CX Today"
     },
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI News"
+      "title": "Salesforce Developers Now Rank AI Above Layoffs as Their Top Career Risk",
+      "url": "https://www.salesforceben.com/salesforce-developers-now-rank-ai-above-layoffs-as-their-top-career-risk/",
+      "source": "Salesforce Ben"
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "source": "TechCrunch AI"
     }
   ]
