@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-22T17:46:09.638Z",
+  "generatedAt": "2026-12-23T17:39:43.881Z",
   "stats": {
-    "considered": 1983,
-    "relevant": 61,
+    "considered": 1986,
+    "relevant": 84,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 657,
-    "minutes": 2.7375,
+    "words": 661,
+    "minutes": 2.754166666666667,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
     "Top Salesforce Spring ’27 Features for Service Cloud — Salesforce Ben +1",
-    "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence — TechCrunch AI",
+    "5 Revenue Tech Acquisitions That Shaped 2026, and What Comes Next — CX Today",
     "AI agents for CRM: What they do and how to use them — HubSpot Marketing Blog",
-    "Why AI is making your GA4 traffic reports look wrong — MarTech"
+    "Snowflake AI Functions in 2026: AI at Enterprise Scale — Snowflake Blog"
   ],
   "sections": [
     {
@@ -30,7 +30,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-22T13:53:19.000Z",
           "summary": "If your service reps spend most of their day juggling calls, messages, and Knowledge, this release is for you.",
-          "score": 129.5,
+          "score": 95.9,
           "alsoCoveredBy": [
             {
               "source": "Salesforce Ben",
@@ -44,7 +44,7 @@
           "source": "Salesforce Ben",
           "date": "2026-12-22T11:48:04.000Z",
           "summary": "Salesforce’s Spring ‘27 release notes have confirmed that several of its core products have reverted to their original Cloud names, rowing back on the Agentforce branding that the company pushed…",
-          "score": 119.6,
+          "score": 87.8,
           "alsoCoveredBy": []
         },
         {
@@ -53,7 +53,7 @@
           "source": "CX Today",
           "date": "2026-12-22T11:10:44.000Z",
           "summary": "Salesforce deepens AI in Marketing Cloud and Claude, while Databricks sharpens CustomerLake CDP strategy in CX Today’s CRM and CDP update.",
-          "score": 106.5,
+          "score": 78.1,
           "alsoCoveredBy": []
         },
         {
@@ -62,7 +62,16 @@
           "source": "Salesforce Ben",
           "date": "2026-12-22T11:31:28.000Z",
           "summary": "Salesforce has recently announced that Trailhead GO, its mobile app for learning Salesforce, will be retired early next year.",
-          "score": 96.8,
+          "score": 71,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe",
+          "url": "https://cxtoday.com/cx-suites-compared-salesforce-microsoft-oracle-sap-and-adobe",
+          "source": "CX Today",
+          "date": "2026-12-23T17:34:26.000Z",
+          "summary": "CX suites are shifting buying decisions: CX Today compares Salesforce, Microsoft, Oracle, SAP and Adobe on AI, CRM, journeys and integrations.",
+          "score": 45.5,
           "alsoCoveredBy": []
         }
       ]
@@ -77,25 +86,7 @@
           "source": "HubSpot Marketing Blog",
           "date": "2026-12-22T13:30:01.000Z",
           "summary": "According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment.",
-          "score": 38,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Real-Time Versus Batch Customer Data: Where Speed Matters",
-          "url": "https://cxtoday.com/real-time-versus-batch-customer-data-where-speed-matters",
-          "source": "CX Today",
-          "date": "2026-12-22T16:29:06.000Z",
-          "summary": "Why CX buyers should balance real-time and batch customer data for CRM, CDP and service systems, with Salesforce and Dr Martens examples.",
-          "score": 26.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Chat-Based CRMs Are Here and the Conversation Is Easy",
-          "url": "https://www.salesforce.com/blog/small-business/chat-based-crms-for-small-teams/",
-          "source": "Salesforce Blog",
-          "date": "2026-12-22T14:00:00.000Z",
-          "summary": "Your best customer details already live in your conversations. Here's how to put them to work.",
-          "score": 22.2,
+          "score": 28.1,
           "alsoCoveredBy": []
         }
       ]
@@ -110,7 +101,16 @@
           "source": "MarTech",
           "date": "2026-12-22T13:38:00.000Z",
           "summary": "Your direct traffic may not be as direct as you think. Uncover attribution blind spots and rethink how you measure customer acquisition.",
-          "score": 26.8,
+          "score": 19.8,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Where should your next marketing dollar go?",
+          "url": "https://martech.org/where-should-your-next-marketing-dollar-go/",
+          "source": "MarTech",
+          "date": "2026-12-23T13:38:00.000Z",
+          "summary": "Look beyond historical channel performance to identify where additional marketing spending can unlock growth.",
+          "score": 17.4,
           "alsoCoveredBy": []
         }
       ]
@@ -120,12 +120,12 @@
       "label": "Data Platforms",
       "items": [
         {
-          "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
-          "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-          "source": "AWS Machine Learning",
-          "date": "2026-12-21T19:00:09.000Z",
-          "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier.",
-          "score": 16.5,
+          "title": "Snowflake AI Functions in 2026: AI at Enterprise Scale",
+          "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/cortex-ai-functions-2026-recap",
+          "source": "Snowflake Blog",
+          "date": "2026-12-22T20:05:19.000Z",
+          "summary": "See what's new in Snowflake AI Functions in 2026: lower-cost AI at scale, automated optimization, long-document parsing, video analytics and governance.",
+          "score": 23.3,
           "alsoCoveredBy": []
         }
       ]
@@ -135,12 +135,12 @@
       "label": "AI",
       "items": [
         {
-          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-21T16:42:11.000Z",
-          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become…",
-          "score": 43.9,
+          "title": "5 Revenue Tech Acquisitions That Shaped 2026, and What Comes Next",
+          "url": "https://cxtoday.com/5-revenue-tech-acquisitions-that-shaped-2026-and-what-comes-next",
+          "source": "CX Today",
+          "date": "2026-12-23T09:01:00.000Z",
+          "summary": "From Seismic and Highspot to Salesforce and Braze, five 2026 revenue tech acquisitions that show how vendors are preparing for AI agents.",
+          "score": 37.9,
           "alsoCoveredBy": []
         },
         {
@@ -149,34 +149,34 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-21T22:30:03.000Z",
           "summary": "Artificial intelligence model developer Anthropic PBC today released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its high-end and midsized large language models.",
-          "score": 43.2,
+          "score": 29.7,
           "alsoCoveredBy": []
         },
         {
-          "title": "AI Agents Are at the Door. Which Ones Will Brands Let In?",
-          "url": "https://cxtoday.com/ai-agents-are-at-the-door-which-ones-will-brands-let-in",
-          "source": "CX Today",
-          "date": "2026-12-22T15:01:00.000Z",
-          "summary": "Personal AI agents are shopping and calling for customers. See how Adobe, Amazon, Google, and Pickle are shaping which ones brands let in.",
-          "score": 42.9,
+          "title": "AI agents are asking questions about their consciousness",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-22T20:43:51.000Z",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "score": 29.2,
           "alsoCoveredBy": []
         },
         {
-          "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
-          "url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-21T21:25:46.000Z",
-          "summary": "OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots.",
-          "score": 39.7,
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-21T16:42:11.000Z",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become…",
+          "score": 29.1,
           "alsoCoveredBy": []
         },
         {
-          "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
-          "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-21T23:42:18.000Z",
-          "summary": "Artificial intelligence training data provider micro1 Inc. today announced that it has agreed to buy OpenHands Inc. for over $100 million.",
-          "score": 38.7,
+          "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+          "url": "https://www.salesforce.com/blog/agent-swarm/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-22T16:17:37.000Z",
+          "summary": "More AI agents don’t automatically make a better team. What matters is whether there’s meaningful work to share and whether agents can effectively build on each other’s contributions.",
+          "score": 27.5,
           "alsoCoveredBy": []
         }
       ]
@@ -189,9 +189,19 @@
       "source": "Salesforce Ben"
     },
     {
+      "title": "CDP RFP Guide: Identity Resolution, Consent and Activation Questions",
+      "url": "https://cxtoday.com/cdp-rfp-guide-identity-resolution-consent-and-activation-questions",
+      "source": "CX Today"
+    },
+    {
       "title": "Top 15 Salesforce Spring ’27 Features for Admins",
       "url": "https://www.salesforceben.com/top-15-salesforce-spring-27-features-for-admins/",
       "source": "Salesforce Ben"
+    },
+    {
+      "title": "AI Agents Are at the Door. Which Ones Will Brands Let In?",
+      "url": "https://cxtoday.com/ai-agents-are-at-the-door-which-ones-will-brands-let-in",
+      "source": "CX Today"
     },
     {
       "title": "Why Does Salesforce Keep Disabling Third-Party Integrations?",
@@ -204,24 +214,14 @@
       "source": "Salesforce Ben"
     },
     {
-      "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
-      "url": "https://www.salesforce.com/blog/agent-swarm/",
-      "source": "Salesforce Blog"
-    },
-    {
       "title": "The AI Governance Checklist for CX Vendor Selection",
       "url": "https://cxtoday.com/the-ai-governance-checklist-for-cx-vendor-selection",
       "source": "CX Today"
     },
     {
-      "title": "Salesforce Developers Now Rank AI Above Layoffs as Their Top Career Risk",
-      "url": "https://www.salesforceben.com/salesforce-developers-now-rank-ai-above-layoffs-as-their-top-career-risk/",
-      "source": "Salesforce Ben"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch AI"
+      "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+      "url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+      "source": "SiliconANGLE AI"
     }
   ]
 }
