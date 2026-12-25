@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T17:29:01.847Z",
+  "generatedAt": "2026-12-25T17:26:13.661Z",
   "stats": {
     "considered": 1987,
-    "relevant": 73,
+    "relevant": 40,
     "featured": 14,
     "quickLinks": 8,
     "sourcesOk": 21,
@@ -14,10 +14,10 @@
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "Top Salesforce Spring ’27 Features for Service Cloud — Salesforce Ben +1",
-    "Inside Anthropic, AI agents run the show and humans try to catch up — TechCrunch AI",
-    "AI agents for CRM: What they do and how to use them — HubSpot Marketing Blog",
-    "Snowflake AI Functions in 2026: AI at Enterprise Scale — Snowflake Blog"
+    "OpenAI resumes use of experimental model that organized AI agent wedding — SiliconANGLE AI",
+    "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe — CX Today",
+    "CDP RFP Guide: Identity Resolution, Consent and Activation Questions — CX Today",
+    "Streamline marketing operations workflows in HubSpot — HubSpot Marketing Blog"
   ],
   "sections": [
     {
@@ -25,53 +25,39 @@
       "label": "Salesforce",
       "items": [
         {
-          "title": "Top Salesforce Spring ’27 Features for Service Cloud",
-          "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-service-cloud/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-22T13:53:19.000Z",
-          "summary": "If your service reps spend most of their day juggling calls, messages, and Knowledge, this release is for you.",
-          "score": 62.4,
-          "alsoCoveredBy": [
-            {
-              "source": "Salesforce Ben",
-              "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-sales/"
-            }
-          ]
-        },
-        {
-          "title": "Salesforce Spring ’27 Confirms the End of Agentforce Cloud Branding",
-          "url": "https://www.salesforceben.com/salesforce-spring-27-confirms-the-end-of-agentforce-cloud-branding/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-22T11:48:04.000Z",
-          "summary": "Salesforce’s Spring ‘27 release notes have confirmed that several of its core products have reverted to their original Cloud names, rowing back on the Agentforce branding that the company pushed…",
-          "score": 56.2,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Expands Its AI Push as Databricks Sharpens CDP Strategy",
-          "url": "https://cxtoday.com/salesforce-expands-ai-push-as-databricks-sharpens-cdp-strategy",
-          "source": "CX Today",
-          "date": "2026-12-22T11:10:44.000Z",
-          "summary": "Salesforce deepens AI in Marketing Cloud and Claude, while Databricks sharpens CustomerLake CDP strategy in CX Today’s CRM and CDP update.",
-          "score": 49.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Salesforce Retires Trailhead GO: Is the Mobile App Era Over?",
-          "url": "https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/",
-          "source": "Salesforce Ben",
-          "date": "2026-12-22T11:31:28.000Z",
-          "summary": "Salesforce has recently announced that Trailhead GO, its mobile app for learning Salesforce, will be retired early next year.",
-          "score": 45.3,
-          "alsoCoveredBy": []
-        },
-        {
           "title": "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe",
           "url": "https://cxtoday.com/cx-suites-compared-salesforce-microsoft-oracle-sap-and-adobe",
           "source": "CX Today",
           "date": "2026-12-23T17:34:26.000Z",
           "summary": "CX suites are shifting buying decisions: CX Today compares Salesforce, Microsoft, Oracle, SAP and Adobe on AI, CRM, journeys and integrations.",
-          "score": 34.2,
+          "score": 22.8,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Top 10 Salesforce Spring ’27 Features for Developers",
+          "url": "https://www.salesforceben.com/top-10-salesforce-spring-27-features-for-developers/",
+          "source": "Salesforce Ben",
+          "date": "2026-12-23T09:04:22.000Z",
+          "summary": "It’s been said that 2026 is the year of the Salesforce Developer, and the Spring ‘27 release is proving that this may just be the case!",
+          "score": 19.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "How to Prove Incremental CX Impact Against a Control Group",
+          "url": "https://cxtoday.com/how-to-prove-incremental-cx-impact-against-a-control-group",
+          "source": "CX Today",
+          "date": "2026-12-23T17:26:11.000Z",
+          "summary": "Control groups can prove CX ROI beyond vendor dashboards, helping buyers judge AI, CCaaS, UJET, Cresta and Agentforce impact for CX Today.",
+          "score": 6.4,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "6 Inbound and Outbound Sales Agents Tips for Startups",
+          "url": "https://www.salesforce.com/blog/small-business/inbound-and-outbound-sales-agents-tips/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-23T14:00:00.000Z",
+          "summary": "Want some inbound and outbound agent tips? Try these if you're startup sales need a boost.",
+          "score": 6.1,
           "alsoCoveredBy": []
         }
       ]
@@ -81,21 +67,12 @@
       "label": "CRM Platforms",
       "items": [
         {
-          "title": "AI agents for CRM: What they do and how to use them",
-          "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
-          "source": "HubSpot Marketing Blog",
-          "date": "2026-12-22T13:30:01.000Z",
-          "summary": "According to HubSpot, 78% of salespeople consider their CRM effective in enhancing sales and marketing alignment.",
-          "score": 18.2,
-          "alsoCoveredBy": []
-        },
-        {
           "title": "Streamline marketing operations workflows in HubSpot",
           "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
           "source": "HubSpot Marketing Blog",
           "date": "2026-12-24T01:15:01.000Z",
           "summary": "Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context…",
-          "score": 17.3,
+          "score": 12.1,
           "alsoCoveredBy": []
         }
       ]
@@ -105,12 +82,30 @@
       "label": "Marketing Tech",
       "items": [
         {
+          "title": "CDP RFP Guide: Identity Resolution, Consent and Activation Questions",
+          "url": "https://cxtoday.com/cdp-rfp-guide-identity-resolution-consent-and-activation-questions",
+          "source": "CX Today",
+          "date": "2026-12-23T16:54:54.000Z",
+          "summary": "Why CDP buyers need to test identity resolution, consent and activation before purchase, with RFP questions from CX Today and Salesforce insights.",
+          "score": 18,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Where should your next marketing dollar go?",
           "url": "https://martech.org/where-should-your-next-marketing-dollar-go/",
           "source": "MarTech",
           "date": "2026-12-23T13:38:00.000Z",
           "summary": "Look beyond historical channel performance to identify where additional marketing spending can unlock growth.",
-          "score": 12.9,
+          "score": 8.4,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "3 predictions for brand marketing in 2027",
+          "url": "https://martech.org/3-predictions-for-brand-marketing-in-2027/",
+          "source": "MarTech",
+          "date": "2026-12-23T13:16:00.000Z",
+          "summary": "AI-assisted buying could reshape how brands manage their reputations, measure visibility, and position themselves against competitors.",
+          "score": 8.3,
           "alsoCoveredBy": []
         }
       ]
@@ -125,7 +120,7 @@
           "source": "Snowflake Blog",
           "date": "2026-12-22T20:05:19.000Z",
           "summary": "See what's new in Snowflake AI Functions in 2026: lower-cost AI at scale, automated optimization, long-document parsing, video analytics and governance.",
-          "score": 15.8,
+          "score": 8.3,
           "alsoCoveredBy": []
         }
       ]
@@ -135,12 +130,30 @@
       "label": "AI",
       "items": [
         {
+          "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+          "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-24T21:09:04.000Z",
+          "summary": "OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so.",
+          "score": 49,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI",
+          "date": "2026-12-24T22:32:42.000Z",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "score": 43.3,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
           "source": "TechCrunch AI",
           "date": "2026-12-23T18:51:10.000Z",
           "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers…",
-          "score": 39.5,
+          "score": 26.6,
           "alsoCoveredBy": []
         },
         {
@@ -149,16 +162,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-23T23:38:20.000Z",
           "summary": "A new report from search engine optimization agency OneLittleWeb has found that three chatbots accounted for 86% of the growth in web visits to artificial intelligence tools over the past year.",
-          "score": 30,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "5 Revenue Tech Acquisitions That Shaped 2026, and What Comes Next",
-          "url": "https://cxtoday.com/5-revenue-tech-acquisitions-that-shaped-2026-and-what-comes-next",
-          "source": "CX Today",
-          "date": "2026-12-23T09:01:00.000Z",
-          "summary": "From Seismic and Highspot to Salesforce and Braze, five 2026 revenue tech acquisitions that show how vendors are preparing for AI agents.",
-          "score": 27.5,
+          "score": 20.8,
           "alsoCoveredBy": []
         },
         {
@@ -167,16 +171,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-23T23:43:29.000Z",
           "summary": "A nonprofit has released a detailed report about Anthropic PBC’s internal artificial intelligence agents and the potential risks they pose.",
-          "score": 26.4,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-24T15:00:00.000Z",
-          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-          "score": 23.6,
+          "score": 18.3,
           "alsoCoveredBy": []
         }
       ]
@@ -184,19 +179,14 @@
   ],
   "quickLinks": [
     {
-      "title": "10 New Salesforce Flow Features in Spring ’27",
-      "url": "https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/",
-      "source": "Salesforce Ben"
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI"
     },
     {
-      "title": "CDP RFP Guide: Identity Resolution, Consent and Activation Questions",
-      "url": "https://cxtoday.com/cdp-rfp-guide-identity-resolution-consent-and-activation-questions",
+      "title": "5 Revenue Tech Acquisitions That Shaped 2026, and What Comes Next",
+      "url": "https://cxtoday.com/5-revenue-tech-acquisitions-that-shaped-2026-and-what-comes-next",
       "source": "CX Today"
-    },
-    {
-      "title": "Top 15 Salesforce Spring ’27 Features for Admins",
-      "url": "https://www.salesforceben.com/top-15-salesforce-spring-27-features-for-admins/",
-      "source": "Salesforce Ben"
     },
     {
       "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
@@ -209,19 +199,24 @@
       "source": "AWS Machine Learning"
     },
     {
-      "title": "AI Agents Are at the Door. Which Ones Will Brands Let In?",
-      "url": "https://cxtoday.com/ai-agents-are-at-the-door-which-ones-will-brands-let-in",
+      "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+      "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
+      "source": "SiliconANGLE AI"
+    },
+    {
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning"
+    },
+    {
+      "title": "Why AI Needs to Understand How We Speak, Not Just What We Say",
+      "url": "https://cxtoday.com/why-ai-needs-to-understand-how-we-speak-not-just-what-we-say",
       "source": "CX Today"
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
-      "url": "https://www.salesforce.com/blog/agent-swarm/",
-      "source": "Salesforce Blog"
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "AWS Machine Learning"
     }
   ]
 }
