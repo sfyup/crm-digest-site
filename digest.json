@@ -1,40 +1,25 @@
 {
-  "generatedAt": "2026-12-26T16:42:36.813Z",
+  "generatedAt": "2026-12-27T17:10:29.659Z",
   "stats": {
     "considered": 1987,
-    "relevant": 19,
-    "featured": 9,
-    "quickLinks": 8,
+    "relevant": 5,
+    "featured": 5,
+    "quickLinks": 0,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 504,
-    "minutes": 2.1,
-    "readTimeLabel": "2–3 min",
+    "words": 328,
+    "minutes": 1.3666666666666667,
+    "readTimeLabel": "1–2 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "OpenAI resumes use of experimental model that organized AI agent wedding — SiliconANGLE AI",
     "Drowning in CRM Pitches? Five CX Leaders Share What to Ask First — CX Today",
-    "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe — CX Today",
-    "CDP RFP Guide: Identity Resolution, Consent and Activation Questions — CX Today"
+    "OpenAI resumes use of experimental model that organized AI agent wedding — SiliconANGLE AI",
+    "In defense of OpenAI’s anti-capitalist poet AI agents — TechCrunch AI",
+    "Study finds AI chatbots abandon safe medical advice when users push back — TechCrunch AI"
   ],
   "sections": [
-    {
-      "key": "salesforce",
-      "label": "Salesforce",
-      "items": [
-        {
-          "title": "CX Suites Compared: Salesforce, Microsoft, Oracle, SAP and Adobe",
-          "url": "https://cxtoday.com/cx-suites-compared-salesforce-microsoft-oracle-sap-and-adobe",
-          "source": "CX Today",
-          "date": "2026-12-23T17:34:26.000Z",
-          "summary": "CX suites are shifting buying decisions: CX Today compares Salesforce, Microsoft, Oracle, SAP and Adobe on AI, CRM, journeys and integrations.",
-          "score": 11.8,
-          "alsoCoveredBy": []
-        }
-      ]
-    },
     {
       "key": "crm",
       "label": "CRM Platforms",
@@ -45,31 +30,7 @@
           "source": "CX Today",
           "date": "2026-12-26T12:01:00.000Z",
           "summary": "Why CRM buyers should define needs first: CX Today hears from Carvana, Charles Tyrwhitt, Good Eggs, Teleperformance and YBS on AI, integration and build vs buy.",
-          "score": 32.1,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Streamline marketing operations workflows in HubSpot",
-          "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
-          "source": "HubSpot Marketing Blog",
-          "date": "2026-12-24T01:15:01.000Z",
-          "summary": "Repeatable workflows are what make marketing campaigns run reliably. Without them, campaign requests arrive in Slack threads, assets sit in shared drives, and leads reach sales without the context…",
-          "score": 7.1,
-          "alsoCoveredBy": []
-        }
-      ]
-    },
-    {
-      "key": "martech",
-      "label": "Marketing Tech",
-      "items": [
-        {
-          "title": "CDP RFP Guide: Identity Resolution, Consent and Activation Questions",
-          "url": "https://cxtoday.com/cdp-rfp-guide-identity-resolution-consent-and-activation-questions",
-          "source": "CX Today",
-          "date": "2026-12-23T16:54:54.000Z",
-          "summary": "Why CDP buyers need to test identity resolution, consent and activation before purchase, with RFP questions from CX Today and Salesforce insights.",
-          "score": 9.2,
+          "score": 23.5,
           "alsoCoveredBy": []
         }
       ]
@@ -84,7 +45,7 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-24T21:09:04.000Z",
           "summary": "OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so.",
-          "score": 33.9,
+          "score": 18.1,
           "alsoCoveredBy": []
         },
         {
@@ -93,79 +54,29 @@
           "source": "TechCrunch AI",
           "date": "2026-12-24T22:32:42.000Z",
           "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-          "score": 30.2,
+          "score": 16.5,
           "alsoCoveredBy": []
         },
         {
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
           "source": "TechCrunch AI",
-          "date": "2026-12-23T18:51:10.000Z",
-          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers…",
-          "score": 14.1,
+          "date": "2026-12-26T18:25:12.000Z",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "score": 15.1,
           "alsoCoveredBy": []
         },
         {
-          "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
-          "url": "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds/",
+          "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+          "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
           "source": "SiliconANGLE AI",
-          "date": "2026-12-23T23:38:20.000Z",
-          "summary": "A new report from search engine optimization agency OneLittleWeb has found that three chatbots accounted for 86% of the growth in web visits to artificial intelligence tools over the past year.",
-          "score": 11.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-24T15:00:00.000Z",
-          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-          "score": 11.7,
+          "date": "2026-12-24T20:40:57.000Z",
+          "summary": "As the year winds down, makers of artificial intelligence models have been blitzing the market with new models — even as they and the people creating them worry they’re losing control.",
+          "score": 4.6,
           "alsoCoveredBy": []
         }
       ]
     }
   ],
-  "quickLinks": [
-    {
-      "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
-      "url": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
-      "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
-      "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-      "source": "AWS Machine Learning"
-    },
-    {
-      "title": "Why AI Needs to Understand How We Speak, Not Just What We Say",
-      "url": "https://cxtoday.com/why-ai-needs-to-understand-how-we-speak-not-just-what-we-say",
-      "source": "CX Today"
-    },
-    {
-      "title": "Human-in-the-Loop Is No Longer a CX Strategy",
-      "url": "https://cxtoday.com/human-in-the-loop-is-not-a-cx-strategy-for-2027",
-      "source": "CX Today"
-    },
-    {
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "source": "AWS Machine Learning"
-    },
-    {
-      "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
-      "url": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
-      "source": "ZDNet Enterprise Software"
-    }
-  ]
+  "quickLinks": []
 }
