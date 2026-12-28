@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-27T17:10:29.659Z",
+  "generatedAt": "2026-12-28T21:15:10.428Z",
   "stats": {
     "considered": 1987,
-    "relevant": 5,
-    "featured": 5,
-    "quickLinks": 0,
+    "relevant": 11,
+    "featured": 8,
+    "quickLinks": 3,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 328,
-    "minutes": 1.3666666666666667,
-    "readTimeLabel": "1–2 min",
+    "words": 447,
+    "minutes": 1.8625,
+    "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "Drowning in CRM Pitches? Five CX Leaders Share What to Ask First — CX Today",
-    "OpenAI resumes use of experimental model that organized AI agent wedding — SiliconANGLE AI",
-    "In defense of OpenAI’s anti-capitalist poet AI agents — TechCrunch AI",
-    "Study finds AI chatbots abandon safe medical advice when users push back — TechCrunch AI"
+    "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot — SiliconANGLE AI",
+    "Top 12 CRMs for Small and Growing Agencies (Paid and Free) — Salesforce Blog",
+    "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 — TechCrunch AI",
+    "Introducing Amazon Bedrock Managed Agents for OpenAI (preview) — AWS Machine Learning"
   ],
   "sections": [
     {
@@ -25,12 +25,30 @@
       "label": "CRM Platforms",
       "items": [
         {
+          "title": "Top 12 CRMs for Small and Growing Agencies (Paid and Free)",
+          "url": "https://www.salesforce.com/blog/small-business/crms-for-small-agencies/",
+          "source": "Salesforce Blog",
+          "date": "2026-12-28T14:00:00.000Z",
+          "summary": "Your boutique agency deserves unique tools. Here’s the top list of CRMs built for agencies.",
+          "score": 18.5,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "7 email automation workflows to set up in HubSpot",
+          "url": "https://blog.hubspot.com/marketing/email-automation-workflows",
+          "source": "HubSpot Marketing Blog",
+          "date": "2026-12-28T13:50:01.000Z",
+          "summary": "Follow-up slips when it depends on someone remembering. A lead fills out a form on Friday, a rep plans to reach out on Monday, and by Wednesday the moment has passed.",
+          "score": 17.7,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Drowning in CRM Pitches? Five CX Leaders Share What to Ask First",
           "url": "https://cxtoday.com/drowning-in-crm-pitches-five-cx-leaders-share-what-to-ask-first",
           "source": "CX Today",
           "date": "2026-12-26T12:01:00.000Z",
           "summary": "Why CRM buyers should define needs first: CX Today hears from Carvana, Charles Tyrwhitt, Good Eggs, Teleperformance and YBS on AI, integration and build vs buy.",
-          "score": 23.5,
+          "score": 13.6,
           "alsoCoveredBy": []
         }
       ]
@@ -40,43 +58,68 @@
       "label": "AI",
       "items": [
         {
-          "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
-          "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+          "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+          "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
           "source": "SiliconANGLE AI",
-          "date": "2026-12-24T21:09:04.000Z",
-          "summary": "OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so.",
-          "score": 18.1,
+          "date": "2026-12-28T18:54:02.000Z",
+          "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch.",
+          "score": 52.7,
           "alsoCoveredBy": []
         },
         {
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
           "source": "TechCrunch AI",
-          "date": "2026-12-24T22:32:42.000Z",
-          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-          "score": 16.5,
+          "date": "2026-12-28T20:33:01.000Z",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "score": 33.9,
           "alsoCoveredBy": []
         },
         {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "source": "TechCrunch AI",
-          "date": "2026-12-26T18:25:12.000Z",
-          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "score": 15.1,
+          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "source": "AWS Machine Learning",
+          "date": "2026-12-28T17:08:11.000Z",
+          "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference…",
+          "score": 25.3,
           "alsoCoveredBy": []
         },
         {
-          "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
-          "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-24T20:40:57.000Z",
-          "summary": "As the year winds down, makers of artificial intelligence models have been blitzing the market with new models — even as they and the people creating them worry they’re losing control.",
-          "score": 4.6,
+          "title": "How to build AI agents without coding",
+          "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
+          "source": "HubSpot Marketing Blog",
+          "date": "2026-12-28T14:10:02.000Z",
+          "summary": "If building an AI agent sounds like something only a developer does, I get it. The phrase brings to mind code editors and API keys, not content calendars and support tickets.",
+          "score": 17.6,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+          "source": "AWS Machine Learning",
+          "date": "2026-12-28T16:30:45.000Z",
+          "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
+          "score": 16.7,
           "alsoCoveredBy": []
         }
       ]
     }
   ],
-  "quickLinks": []
+  "quickLinks": [
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI"
+    }
+  ]
 }
