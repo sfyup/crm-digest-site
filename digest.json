@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-29T18:24:44.563Z",
+  "generatedAt": "2026-12-30T23:07:30.633Z",
   "stats": {
     "considered": 1987,
-    "relevant": 18,
-    "featured": 10,
+    "relevant": 21,
+    "featured": 11,
     "quickLinks": 8,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 513,
-    "minutes": 2.1375,
+    "words": 540,
+    "minutes": 2.25,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
   "tldr": [
-    "The Year in Review - the year in enterprise buyer agentic reality in 2026 — Diginomica",
-    "Top 12 CRMs for Small and Growing Agencies (Paid and Free) — Salesforce Blog",
-    "How audience segmentation improves campaign results — HubSpot Marketing Blog",
-    "Deconstructing Lakebase — Databricks Blog"
+    "Model Context Protocol: How it connects AI to your CRM — HubSpot Marketing Blog",
+    "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available — Databricks Blog",
+    "Why Your CX Platform Modernization Is a Security Decision — CX Today",
+    "How audience segmentation improves campaign results — HubSpot Marketing Blog"
   ],
   "sections": [
     {
@@ -25,21 +25,30 @@
       "label": "CRM Platforms",
       "items": [
         {
+          "title": "Why Your CX Platform Modernization Is a Security Decision",
+          "url": "https://cxtoday.com/why-your-next-cx-platform-is-a-security-decision",
+          "source": "CX Today",
+          "date": "2026-12-30T15:01:00.000Z",
+          "summary": "Legacy CRM debt now raises security risk: CX Today on CrowdStrike, ServiceNow, Datactics, Chainguard and Red Hat as attackers exploit gaps.",
+          "score": 17.9,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "How to measure ChatGPT referral traffic in HubSpot",
+          "url": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+          "source": "HubSpot Marketing Blog",
+          "date": "2026-12-30T14:35:02.000Z",
+          "summary": "HubSpot lets marketers measure ChatGPT referral traffic by identifying visits from the answer engine. On eligible plans, attribution reporting can also help marketers connect tracked interactions to…",
+          "score": 16.8,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Top 12 CRMs for Small and Growing Agencies (Paid and Free)",
           "url": "https://www.salesforce.com/blog/small-business/crms-for-small-agencies/",
           "source": "Salesforce Blog",
           "date": "2026-12-28T14:00:00.000Z",
           "summary": "Your boutique agency deserves unique tools. Here’s the top list of CRMs built for agencies.",
-          "score": 14.1,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "7 email automation workflows to set up in HubSpot",
-          "url": "https://blog.hubspot.com/marketing/email-automation-workflows",
-          "source": "HubSpot Marketing Blog",
-          "date": "2026-12-28T13:50:01.000Z",
-          "summary": "Follow-up slips when it depends on someone remembering. A lead fills out a form on Friday, a rep plans to reach out on Monday, and by Wednesday the moment has passed.",
-          "score": 13.5,
+          "score": 8.1,
           "alsoCoveredBy": []
         }
       ]
@@ -54,16 +63,7 @@
           "source": "HubSpot Marketing Blog",
           "date": "2026-12-29T13:30:01.000Z",
           "summary": "Audience segmentation improves campaign performance by grouping contacts who share traits or behaviors, so that each group receives a message, offer, and timing tailored to its needs.",
-          "score": 13.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "AI traffic attribution: How to measure what analytics miss",
-          "url": "https://blog.hubspot.com/marketing/ai-traffic-attribution",
-          "source": "HubSpot Marketing Blog",
-          "date": "2026-12-29T13:30:01.000Z",
-          "summary": "AI traffic attribution is a reporting trap for marketers. Across 97 B2B and lead-generation websites, just 0.5% of 28.9 million sessions had an identifiable AI source in Orbit Media’s 2026 AI…",
-          "score": 9.6,
+          "score": 9.4,
           "alsoCoveredBy": []
         }
       ]
@@ -73,12 +73,21 @@
       "label": "Data Platforms",
       "items": [
         {
+          "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+          "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+          "source": "Databricks Blog",
+          "date": "2026-12-29T20:22:38.000Z",
+          "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
+          "score": 31.7,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "Deconstructing Lakebase",
           "url": "https://www.databricks.com/blog/deconstructing-lakebase",
           "source": "Databricks Blog",
           "date": "2026-12-28T23:23:59.000Z",
           "summary": "This post is adapted from this&nbsp;talk at PGConf.EU 2026.&nbsp;Databricks Lakebase is a fully...",
-          "score": 9.6,
+          "score": 6,
           "alsoCoveredBy": []
         }
       ]
@@ -88,21 +97,21 @@
       "label": "AI",
       "items": [
         {
+          "title": "Model Context Protocol: How it connects AI to your CRM",
+          "url": "https://blog.hubspot.com/marketing/model-context-protocol",
+          "source": "HubSpot Marketing Blog",
+          "date": "2026-12-30T14:50:02.000Z",
+          "summary": "Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software.",
+          "score": 49.7,
+          "alsoCoveredBy": []
+        },
+        {
           "title": "The Year in Review - the year in enterprise buyer agentic reality in 2026",
           "url": "https://diginomica.com/year-review-year-enterprise-buyer-agentic-reality-2026",
           "source": "Diginomica",
           "date": "2026-12-29T11:00:01.000Z",
           "summary": "Agentic AI is no stranger when it comes to marketing hype and enthusiastic hyperbole - but there were a number of customer stories that emerged this year that show how enterprise buyers are actually…",
-          "score": 42,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
-          "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-28T18:54:02.000Z",
-          "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch.",
-          "score": 40.8,
+          "score": 28.4,
           "alsoCoveredBy": []
         },
         {
@@ -111,7 +120,16 @@
           "source": "CX Today",
           "date": "2026-12-29T09:01:00.000Z",
           "summary": "AI agents in printer and scanner workflows can expose sensitive data; CX Today hears Vasion CTO Corey Ercanbrack on zero trust, dark data and fraud.",
-          "score": 39.9,
+          "score": 26.7,
+          "alsoCoveredBy": []
+        },
+        {
+          "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+          "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+          "source": "SiliconANGLE AI",
+          "date": "2026-12-28T18:54:02.000Z",
+          "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch.",
+          "score": 24.6,
           "alsoCoveredBy": []
         },
         {
@@ -120,22 +138,18 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-28T23:14:19.000Z",
           "summary": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them.",
-          "score": 36.7,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
-          "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
-          "source": "SiliconANGLE AI",
-          "date": "2026-12-29T03:32:20.000Z",
-          "summary": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation,…",
-          "score": 33.5,
+          "score": 23,
           "alsoCoveredBy": []
         }
       ]
     }
   ],
   "quickLinks": [
+    {
+      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "source": "SiliconANGLE AI"
+    },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -147,8 +161,18 @@
       "source": "AWS Machine Learning"
     },
     {
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "source": "AWS Machine Learning"
+    },
+    {
       "title": "How to build AI agents without coding",
       "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
+      "source": "HubSpot Marketing Blog"
+    },
+    {
+      "title": "7 email automation workflows to set up in HubSpot",
+      "url": "https://blog.hubspot.com/marketing/email-automation-workflows",
       "source": "HubSpot Marketing Blog"
     },
     {
@@ -157,24 +181,9 @@
       "source": "AWS Machine Learning"
     },
     {
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
-      "source": "AWS Machine Learning"
-    },
-    {
       "title": "Reuse Layer: What compounds when AI engineers leave the room",
       "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
       "source": "AWS Machine Learning"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI"
     }
   ]
 }
