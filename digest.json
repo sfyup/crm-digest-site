@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T18:18:38.663Z",
+  "generatedAt": "2027-01-01T18:38:51.537Z",
   "stats": {
     "considered": 1987,
-    "relevant": 22,
-    "featured": 11,
-    "quickLinks": 8,
+    "relevant": 11,
+    "featured": 10,
+    "quickLinks": 1,
     "sourcesOk": 21,
     "sourcesTotal": 24,
     "windowHours": 72,
-    "words": 552,
-    "minutes": 2.3,
+    "words": 480,
+    "minutes": 2,
     "readTimeLabel": "2–3 min",
     "summarizer": "source excerpts (no model)"
   },
@@ -17,9 +17,24 @@
     "Model Context Protocol: How it connects AI to your CRM — HubSpot Marketing Blog",
     "The CX Technology Outlook for 2027-29 — CX Today",
     "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available — Databricks Blog",
-    "How audience segmentation improves campaign results — HubSpot Marketing Blog"
+    "When Consolidating a CX Stack Makes Things Worse — CX Today"
   ],
   "sections": [
+    {
+      "key": "salesforce",
+      "label": "Salesforce",
+      "items": [
+        {
+          "title": "When Consolidating a CX Stack Makes Things Worse",
+          "url": "https://cxtoday.com/when-consolidating-a-cx-stack-makes-things-worse",
+          "source": "CX Today",
+          "date": "2026-12-31T06:56:44.000Z",
+          "summary": "CX stack consolidation can cut costs, but CX Today explains why losing specialist features, Genesys or Salesforce resilience and WFM can backfire.",
+          "score": 9.8,
+          "alsoCoveredBy": []
+        }
+      ]
+    },
     {
       "key": "crm",
       "label": "CRM Platforms",
@@ -30,7 +45,7 @@
           "source": "CX Today",
           "date": "2026-12-31T07:01:36.000Z",
           "summary": "CX Today on 2027-29: AI agents, CRM, CDP and contact centre platforms will reshape CX, but costs, regulation and skills matter.",
-          "score": 25.2,
+          "score": 18,
           "alsoCoveredBy": []
         },
         {
@@ -39,7 +54,7 @@
           "source": "CX Today",
           "date": "2026-12-30T15:01:00.000Z",
           "summary": "Legacy CRM debt now raises security risk: CX Today on CrowdStrike, ServiceNow, Datactics, Chainguard and Red Hat as attackers exploit gaps.",
-          "score": 14,
+          "score": 9,
           "alsoCoveredBy": []
         },
         {
@@ -48,22 +63,7 @@
           "source": "HubSpot Marketing Blog",
           "date": "2026-12-30T14:35:02.000Z",
           "summary": "HubSpot lets marketers measure ChatGPT referral traffic by identifying visits from the answer engine. On eligible plans, attribution reporting can also help marketers connect tracked interactions to…",
-          "score": 13.1,
-          "alsoCoveredBy": []
-        }
-      ]
-    },
-    {
-      "key": "martech",
-      "label": "Marketing Tech",
-      "items": [
-        {
-          "title": "How audience segmentation improves campaign results",
-          "url": "https://blog.hubspot.com/marketing/audience-segmentation-campaign-performance",
-          "source": "HubSpot Marketing Blog",
-          "date": "2026-12-29T13:30:01.000Z",
-          "summary": "Audience segmentation improves campaign performance by grouping contacts who share traits or behaviors, so that each group receives a message, offer, and timing tailored to its needs.",
-          "score": 6.5,
+          "score": 8.5,
           "alsoCoveredBy": []
         }
       ]
@@ -78,16 +78,7 @@
           "source": "Databricks Blog",
           "date": "2026-12-29T20:22:38.000Z",
           "summary": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
-          "score": 22.9,
-          "alsoCoveredBy": []
-        },
-        {
-          "title": "Deconstructing Lakebase",
-          "url": "https://www.databricks.com/blog/deconstructing-lakebase",
-          "source": "Databricks Blog",
-          "date": "2026-12-28T23:23:59.000Z",
-          "summary": "This post is adapted from this&nbsp;talk at PGConf.EU 2026.&nbsp;Databricks Lakebase is a fully...",
-          "score": 3.6,
+          "score": 11.8,
           "alsoCoveredBy": []
         }
       ]
@@ -102,7 +93,7 @@
           "source": "HubSpot Marketing Blog",
           "date": "2026-12-30T14:50:02.000Z",
           "summary": "Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software.",
-          "score": 38.8,
+          "score": 25,
           "alsoCoveredBy": []
         },
         {
@@ -111,16 +102,16 @@
           "source": "SiliconANGLE AI",
           "date": "2026-12-30T23:37:16.000Z",
           "summary": "SpaceX Corp. reportedly suspended its employees’ access to Anthropic’s artificial intelligence models after finding that they had breached its terms of service.",
-          "score": 25.4,
+          "score": 17.4,
           "alsoCoveredBy": []
         },
         {
-          "title": "The Year in Review - the year in enterprise buyer agentic reality in 2026",
-          "url": "https://diginomica.com/year-review-year-enterprise-buyer-agentic-reality-2026",
-          "source": "Diginomica",
-          "date": "2026-12-29T11:00:01.000Z",
-          "summary": "Agentic AI is no stranger when it comes to marketing hype and enthusiastic hyperbole - but there were a number of customer stories that emerged this year that show how enterprise buyers are actually…",
-          "score": 19.3,
+          "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+          "source": "AWS Machine Learning",
+          "date": "2026-12-31T17:56:15.000Z",
+          "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
+          "score": 13.1,
           "alsoCoveredBy": []
         },
         {
@@ -129,16 +120,16 @@
           "source": "AWS Machine Learning",
           "date": "2026-12-30T23:30:18.000Z",
           "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster,…",
-          "score": 18.7,
+          "score": 12.8,
           "alsoCoveredBy": []
         },
         {
-          "title": "Could AI Agents Expose Sensitive Data in Your Document Workflows?",
-          "url": "https://cxtoday.com/ai-agents-could-expose-sensitive-data-in-legacy-workflows",
-          "source": "CX Today",
-          "date": "2026-12-29T09:01:00.000Z",
-          "summary": "AI agents in printer and scanner workflows can expose sensitive data; CX Today hears Vasion CTO Corey Ercanbrack on zero trust, dark data and fraud.",
-          "score": 17.8,
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "source": "Hugging Face Blog",
+          "date": "2026-12-31T00:00:00.000Z",
+          "summary": "",
+          "score": 10.5,
           "alsoCoveredBy": []
         }
       ]
@@ -146,44 +137,9 @@
   ],
   "quickLinks": [
     {
-      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
       "source": "AWS Machine Learning"
-    },
-    {
-      "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
-      "url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Anthropic removes Claude Desktop module that collected user device data",
-      "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "When Consolidating a CX Stack Makes Things Worse",
-      "url": "https://cxtoday.com/when-consolidating-a-cx-stack-makes-things-worse",
-      "source": "CX Today"
-    },
-    {
-      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
-      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
-      "source": "SiliconANGLE AI"
-    },
-    {
-      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
-      "source": "AWS Machine Learning"
-    },
-    {
-      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
-      "source": "AWS Machine Learning"
-    },
-    {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI"
     }
   ]
 }
